@@ -12,33 +12,33 @@
       "salary_display": "Not provided",
       "posting_date": "20261124",
       "job_description_original": " Product Manual (商品手冊)，進行版本管理。\n\n五、文件與資料管理\n1. 商品圖片分類、整理與歸檔。\n2. 標籤與商品資料文件建檔，確保系統化管理。\n\n六、其他主管交辦事項\n依專案需求，協助跨部門資料彙整與作業支援。\n\n",
-      "job_title_en": "Apparel Product Procurement Staff (Contract)",
-      "summary_en": "This role focuses on administrative support for apparel procurement, including manual version control and product data management. It is a contract position centered on documentation, image classification, and cross-departmental coordination.",
-      "summary_zh": "此職位專注於服飾採購的行政支援，包括商品手冊的版本管理與產品資料管理。這是一個約聘職位，核心工作在於文件管理、圖片分類以及跨部門作業支援。",
+      "job_title_en": "Apparel Procurement Assistant (Contract)",
+      "summary_en": "This role focuses on administrative and operational support for apparel procurement, specifically managing product manuals and data filing. It is an entry-level or support-oriented position centered on documentation rather than strategic product or project management.",
+      "summary_zh": "此職位專注於服飾採購的行政與營運支援，特別是商品手冊的版本管理與資料歸檔。這是一個偏向行政支援的約聘職位，核心在於文件處理而非策略性的產品或專案管理。",
       "classification": "Other",
-      "rationale_en": "The role is primarily administrative and procurement-focused, involving data entry and manual management rather than product strategy or project lifecycle management.",
-      "rationale_zh": "該職位主要側重於行政與採購支援，涉及資料輸入與手冊管理，而非產品策略或專案生命週期管理。",
+      "rationale_en": "The job description emphasizes data entry, manual version control, and image filing, which are administrative procurement tasks rather than PM or PjM responsibilities.",
+      "rationale_zh": "職位描述強調資料輸入、手冊版本控制和圖片歸檔，屬於採購行政庶務，而非產品策略或專案生命週期管理。",
       "competencies": [
         {
-          "category": "Skills",
+          "category": "Knowledge",
           "name_en": "Version Control Management",
-          "name_zh": "版本管理能力",
+          "name_zh": "版本管理知識",
           "evidence_type": "Explicit",
           "excerpt": "Product Manual (商品手冊)，進行版本管理。"
         },
         {
-          "category": "Knowledge",
-          "name_en": "Systematic Data Management",
-          "name_zh": "系統化資料管理",
+          "category": "Skills",
+          "name_en": "Data Archiving and Classification",
+          "name_zh": "資料歸檔與分類技能",
           "evidence_type": "Explicit",
-          "excerpt": "標籤與商品資料文件建檔，確保系統化管理。"
+          "excerpt": "商品圖片分類、整理與歸檔。"
         },
         {
           "category": "Attitudes",
-          "name_en": "Cross-departmental Support",
-          "name_zh": "跨部門支援態度",
+          "name_en": "Systematic Management Mindset",
+          "name_zh": "系統化管理態度",
           "evidence_type": "Explicit",
-          "excerpt": "協助跨部門資料彙整與作業支援。"
+          "excerpt": "標籤與商品資料文件建檔，確保系統化管理。"
         }
       ]
     },
@@ -53,30 +53,30 @@
       "posting_date": "20261120",
       "job_description_original": "關單位執行。\n\n1.  新產品開發專案追蹤與協調：追蹤健身器材新產品從設計、規格確認、樣品驗證、開模、測試至試量產各階段進度，協調台灣辦公室與廈門工廠，確保專案順利推進。\n\n2.  產品規格與文件管理：彙整及維護產品規格表（Product",
       "job_title_en": "Project Manager (Fitness Equipment Development)",
-      "summary_en": "This position manages the development lifecycle of fitness equipment, coordinating between design, testing, and mass production. It requires strong coordination skills to bridge the gap between the Taiwan office and overseas factories.",
-      "summary_zh": "此職位負責健身器材開發週期的管理，協調從設計、測試到量產的各個階段。需要強大的協調能力，以連結台灣辦公室與海外工廠的溝通。",
+      "summary_en": "The position is dedicated to tracking the hardware development lifecycle of fitness equipment from design to trial production. It requires heavy coordination between the design office and the manufacturing plant to ensure schedule adherence.",
+      "summary_zh": "此職位致力於追蹤健身器材從設計到試量產的硬體開發生命週期。需要頻繁協調設計辦公室與製造工廠，以確保專案進度符合預期。",
       "classification": "PjM",
-      "rationale_en": "The focus is on tracking progress, coordinating schedules, and managing documentation across specific development stages to ensure project delivery.",
-      "rationale_zh": "重點在於追蹤進度、協調時程並管理特定開發階段的文件，以確保專案順利交付。",
+      "rationale_en": "The core duties focus on tracking progress, coordinating between sites, and managing development milestones (NPI), which are classic Project Management functions.",
+      "rationale_zh": "核心職責集中在進度追蹤、跨廠區協調及管理開發里程碑（NPI），屬於典型的專案管理職能。",
       "competencies": [
         {
-          "category": "Skills",
-          "name_en": "Project Progress Tracking",
-          "name_zh": "專案進度追蹤",
+          "category": "Knowledge",
+          "name_en": "NPI Lifecycle Tracking",
+          "name_zh": "新產品開發流程追蹤",
           "evidence_type": "Explicit",
           "excerpt": "追蹤健身器材新產品從設計、規格確認、樣品驗證、開模、測試至試量產各階段進度"
         },
         {
           "category": "Skills",
           "name_en": "Cross-site Coordination",
-          "name_zh": "跨廠區協調",
+          "name_zh": "跨廠區協調能力",
           "evidence_type": "Explicit",
           "excerpt": "協調台灣辦公室與廈門工廠，確保專案順利推進。"
         },
         {
-          "category": "Knowledge",
-          "name_en": "Product Specification Maintenance",
-          "name_zh": "產品規格維護",
+          "category": "Skills",
+          "name_en": "Technical Document Maintenance",
+          "name_zh": "技術文件維護",
           "evidence_type": "Explicit",
           "excerpt": "彙整及維護產品規格表（Product"
         }
@@ -92,24 +92,17 @@
       "salary_display": "Not provided",
       "posting_date": "20261118",
       "job_description_original": "熟悉液晶顯示器產品 和 電容式觸控產品，具有整合觸控螢幕 經驗為佳 \n\n1. 執行新產品開發專案之規劃，從RFQ，Proposal 討論，樣品製作到量產 \n2. 制定新產品NPI – New Product Introduction，協調R&D團",
-      "job_title_en": "Product Manager (LCD & Touch Solutions)",
-      "summary_en": "The role involves managing LCD and touch product development from initial RFQ and proposal stages through to mass production. It emphasizes New Product Introduction (NPI) and close collaboration with R&D teams.",
-      "summary_zh": "此職位負責液晶顯示器與觸控產品的開發管理，涵蓋從 RFQ、提案到量產的過程。重點在於新產品導入 (NPI) 以及與研發團隊的緊密協作。",
+      "job_title_en": "Product Manager (Display & Touch Solutions)",
+      "summary_en": "This role involves managing the end-to-end development of LCD and touch products, starting from the initial RFQ and proposal phase. It bridges the gap between customer requirements and R&D execution during the NPI process.",
+      "summary_zh": "此職位負責液晶顯示器與觸控產品的端到端開發管理，從最初的RFQ與提案階段開始。它在NPI過程中扮演客戶需求與研發執行之間的橋樑。",
       "classification": "Hybrid",
-      "rationale_en": "The role combines strategic product planning (RFQ, Proposal) with execution-heavy NPI and R&D coordination.",
-      "rationale_zh": "該職位結合了策略性的產品規劃（RFQ、提案）與執行導向的 NPI 及研發協調。",
+      "rationale_en": "The role covers both product definition/proposals (PM) and the execution/coordination of the development project (PjM).",
+      "rationale_zh": "該職位涵蓋了產品定義與提案（PM）以及開發專案的執行與協調（PjM）。",
       "competencies": [
         {
           "category": "Knowledge",
-          "name_en": "NPI Process Management",
-          "name_zh": "新產品導入流程管理",
-          "evidence_type": "Explicit",
-          "excerpt": "制定新產品NPI – New Product Introduction"
-        },
-        {
-          "category": "Skills",
-          "name_en": "RFQ & Proposal Development",
-          "name_zh": "報價需求與提案開發",
+          "name_en": "RFQ and Proposal Planning",
+          "name_zh": "RFQ與提案規劃",
           "evidence_type": "Explicit",
           "excerpt": "執行新產品開發專案之規劃，從RFQ，Proposal 討論"
         },
@@ -118,7 +111,14 @@
           "name_en": "Touch Screen Integration",
           "name_zh": "觸控螢幕整合知識",
           "evidence_type": "Explicit",
-          "excerpt": "具有整合觸控螢幕 經驗為佳"
+          "excerpt": "熟悉液晶顯示器產品 和 電容式觸控產品，具有整合觸控螢幕 經驗為佳"
+        },
+        {
+          "category": "Skills",
+          "name_en": "Cross-functional R&D Coordination",
+          "name_zh": "跨部門研發協調",
+          "evidence_type": "Explicit",
+          "excerpt": "制定新產品NPI – New Product Introduction，協調R&D團"
         }
       ]
     },
@@ -133,39 +133,39 @@
       "posting_date": "20261120",
       "job_description_original": "1. 產品或專案管理 \r\n2. 專案現場支援 \r\n3. 與客戶溝通解決問題 \r\n4. 跨部門處理問題 \r\n5. 市場與前端資訊收集分析\r\n6. 銷售策略規劃，產品上市宣告，產品定價與促銷規劃，產品生命終止規劃\r\n7. 市場與前端資訊收集分析\r\n8. 撰寫 Functional Spec / Technical Paper \r\n9. 各區業務產品相關支援事項 (國際展會支援)",
       "job_title_en": "Product Manager",
-      "summary_en": "This comprehensive role covers the entire product lifecycle, from market analysis and pricing strategy to technical documentation and international exhibition support. It requires a blend of strategic planning and technical writing capabilities.",
-      "summary_zh": "此職位涵蓋完整的產品生命週期，從市場分析、定價策略到技術文件撰寫及國際展會支援。需要結合策略規劃與技術文件撰寫的能力。",
+      "summary_en": "A comprehensive PM role responsible for the full product lifecycle, including market analysis, pricing, and sales strategy. It also requires technical proficiency in writing functional specifications and supporting international exhibitions.",
+      "summary_zh": "這是一個全面的產品經理職位，負責完整的產品生命週期，包括市場分析、定價和銷售策略。同時需要具備撰寫功能規格書及支援國際展會的技術與溝通能力。",
       "classification": "PM",
-      "rationale_en": "The responsibilities emphasize market analysis, pricing, sales strategy, and product lifecycle planning, which are core PM functions.",
-      "rationale_zh": "職責強調市場分析、定價、銷售策略及產品生命週期規劃，這些都是核心的產品管理職能。",
+      "rationale_en": "The focus is heavily on market strategy, pricing, product positioning, and lifecycle planning (EOL), which are core PM responsibilities.",
+      "rationale_zh": "職責重點在於市場策略、定價、產品定位及生命週期規劃（EOL），這些都是產品經理的核心職責。",
       "competencies": [
         {
-          "category": "Skills",
-          "name_en": "Market Information Analysis",
-          "name_zh": "市場資訊分析",
-          "evidence_type": "Explicit",
-          "excerpt": "市場與前端資訊收集分析"
-        },
-        {
           "category": "Knowledge",
-          "name_en": "Product Lifecycle Planning",
-          "name_zh": "產品生命週期規劃",
+          "name_en": "Product Lifecycle Management (PLM)",
+          "name_zh": "產品生命週期管理",
           "evidence_type": "Explicit",
           "excerpt": "銷售策略規劃，產品上市宣告，產品定價與促銷規劃，產品生命終止規劃"
         },
         {
           "category": "Skills",
-          "name_en": "Technical Documentation",
-          "name_zh": "技術文件撰寫",
+          "name_en": "Technical Specification Writing",
+          "name_zh": "技術規格撰寫",
           "evidence_type": "Explicit",
           "excerpt": "撰寫 Functional Spec / Technical Paper"
         },
         {
-          "category": "Attitudes",
-          "name_en": "Customer-Centric Problem Solving",
-          "name_zh": "以客戶為中心的解決問題態度",
+          "category": "Knowledge",
+          "name_en": "Market Intelligence Analysis",
+          "name_zh": "市場情報分析",
           "evidence_type": "Explicit",
-          "excerpt": "與客戶溝通解決問題"
+          "excerpt": "市場與前端資訊收集分析"
+        },
+        {
+          "category": "Skills",
+          "name_en": "International Business Support",
+          "name_zh": "國際業務支援",
+          "evidence_type": "Explicit",
+          "excerpt": "各區業務產品相關支援事項 (國際展會支援)"
         }
       ]
     },
@@ -180,32 +180,32 @@
       "posting_date": "20261124",
       "job_description_original": "（Launch）、定價與促銷（Pricing/Promotion），以及產品終止（EOL）規劃\n2. 產品規格與技術文件 (Product Definition & Documentation)\n•\t規格定義與撰寫： 撰寫功能規格書（",
       "job_title_en": "Product Manager",
-      "summary_en": "This position focuses on the commercial and technical definition of products, including pricing, promotion, and end-of-life planning. It involves detailed functional specification writing and product documentation management.",
-      "summary_zh": "此職位專注於產品的商業與技術定義，包括定價、促銷及產品終止規劃。工作內容涉及詳細的功能規格書撰寫與產品文件管理。",
+      "summary_en": "This position focuses on the commercial launch and technical definition of products. Key responsibilities include pricing strategy, promotion planning, and the creation of detailed functional specification documents.",
+      "summary_zh": "此職位專注於產品的商業上市與技術定義。主要職責包括定價策略、促銷規劃，以及詳細功能規格文件的建立。",
       "classification": "PM",
-      "rationale_en": "The focus is on product definition, market positioning (pricing/promotion), and lifecycle management rather than just project execution.",
-      "rationale_zh": "重點在於產品定義、市場定位（定價/促銷）及生命週期管理，而非僅僅是專案執行。",
+      "rationale_en": "The description highlights product definition, pricing, and launch strategies, which are the primary domains of a Product Manager.",
+      "rationale_zh": "職位描述強調產品定義、定價和上市策略，這些是產品經理的主要領域。",
       "competencies": [
         {
           "category": "Knowledge",
-          "name_en": "Product Commercialization",
-          "name_zh": "產品商業化知識",
+          "name_en": "Pricing and Promotion Strategy",
+          "name_zh": "定價與促銷策略",
           "evidence_type": "Explicit",
-          "excerpt": "（Launch）、定價與促銷（Pricing/Promotion），以及產品終止（EOL）規劃"
+          "excerpt": "（Launch）、定價與促銷（Pricing/Promotion）"
         },
         {
           "category": "Skills",
-          "name_en": "Functional Specification Definition",
-          "name_zh": "功能規格定義",
+          "name_en": "Product Definition & Documentation",
+          "name_zh": "產品定義與文件化技能",
           "evidence_type": "Explicit",
-          "excerpt": "規格定義與撰寫： 撰寫功能規格書"
+          "excerpt": "產品規格與技術文件 (Product Definition & Documentation)"
         },
         {
           "category": "Knowledge",
-          "name_en": "Product Documentation Management",
-          "name_zh": "產品文件管理",
+          "name_en": "End-of-Life (EOL) Planning",
+          "name_zh": "產品退市規劃",
           "evidence_type": "Explicit",
-          "excerpt": "產品規格與技術文件 (Product Definition & Documentation)"
+          "excerpt": "以及產品終止（EOL）規劃"
         }
       ]
     },
@@ -220,32 +220,32 @@
       "posting_date": "20261117",
       "job_description_original": "1.掌握市場趨勢與客戶需求，制定產品定位、Roadmap 及市場策略。\n2.規劃產品開發、上市時程與通路布局，推動產品商業化。\n3.依客戶需求提出整體解決方案，負責專案提案、成本分析、報價及獲利評估。\n4.整合研發、業務及供應鏈資源，推動跨部門專案落地。\n5.跨部門溝通及相關問題解決。",
       "job_title_en": "Product Manager",
-      "summary_en": "This role focuses on the full product lifecycle from market trend analysis to commercialization. It requires a strategic mindset to define roadmaps and handle financial aspects like cost analysis and pricing.",
-      "summary_zh": "此職位負責從市場趨勢分析到產品商業化的完整生命週期。需要具備制定產品藍圖的策略思維，並處理成本分析與報價等財務評估。",
+      "summary_en": "This role focuses on the full product lifecycle from market trend analysis to commercialization. It requires a strategic mindset to define roadmaps and cost-benefit analyses while coordinating cross-functional teams.",
+      "summary_zh": "此職位專注於從市場趨勢分析到商業化的完整產品生命週期。需要具備制定產品路線圖與成本效益分析的策略思維，並協調跨部門團隊執行。",
       "classification": "PM",
-      "rationale_en": "The role emphasizes market strategy, roadmap definition, and product positioning, which are core PM responsibilities.",
-      "rationale_zh": "該職位強調市場策略、產品藍圖定義及產品定位，這些是產品經理的核心職責。",
+      "rationale_en": "The job description emphasizes market strategy, product roadmap, and commercialization, which are core product management functions.",
+      "rationale_zh": "工作說明強調市場策略、產品路線圖及商業化，這些皆為產品管理的核職責。",
       "competencies": [
         {
           "category": "Knowledge",
-          "name_en": "Market Trend Analysis",
-          "name_zh": "市場趨勢分析",
+          "name_en": "Market Strategy & Positioning",
+          "name_zh": "市場策略與定位",
           "evidence_type": "Explicit",
-          "excerpt": "掌握市場趨勢與客戶需求"
+          "excerpt": "掌握市場趨勢與客戶需求，制定產品定位、Roadmap 及市場策略。"
         },
         {
           "category": "Skills",
-          "name_en": "Product Roadmap Planning",
-          "name_zh": "產品藍圖規劃",
+          "name_en": "Financial & Profitability Analysis",
+          "name_zh": "財務與獲利分析",
           "evidence_type": "Explicit",
-          "excerpt": "制定產品定位、Roadmap 及市場策略"
+          "excerpt": "負責專案提案、成本分析、報價及獲利評估。"
         },
         {
-          "category": "Skills",
-          "name_en": "Financial Evaluation",
-          "name_zh": "財務評估",
+          "category": "Attitudes",
+          "name_en": "Cross-functional Integration",
+          "name_zh": "跨部門整合能力",
           "evidence_type": "Explicit",
-          "excerpt": "負責專案提案、成本分析、報價及獲利評估"
+          "excerpt": "整合研發、業務及供應鏈資源，推動跨部門專案落地。"
         }
       ]
     },
@@ -260,32 +260,32 @@
       "posting_date": "20261109",
       "job_description_original": "1.\t熟悉整流器、二極體類、電晶體等相關元件的產品。\n2.\t與業務單位及工程單位合作，訂立產品線銷售計劃。\n3.\t制定價格策略及庫存管控。\n4.\t有保護零件，Connector，Switch，EMC經驗優先。\n\n",
       "job_title_en": "Product Manager",
-      "summary_en": "This position is centered on managing specific electronic component lines, focusing on sales planning and pricing strategies. It involves close collaboration with sales and engineering to manage inventory and market presence.",
-      "summary_zh": "此職位專注於管理特定的電子零件產品線，重點在於銷售計畫與價格策略。需要與業務和工程單位緊密合作，以管理庫存和市場表現。",
+      "summary_en": "This position is centered on managing specific electronic component product lines like rectifiers and diodes. Key responsibilities include sales planning, pricing strategies, and inventory control to optimize product performance.",
+      "summary_zh": "此職位核心在於管理整流器與二極體等特定電子元件產品線。主要職責包括銷售計畫制定、價格策略及庫存管控，以優化產品表現。",
       "classification": "PM",
-      "rationale_en": "The focus on pricing strategy and sales planning for a product line aligns with traditional product management.",
-      "rationale_zh": "專注於產品線的價格策略和銷售計畫，符合傳統產品管理的職能。",
+      "rationale_en": "The focus is on product line management, pricing, and inventory control rather than project timelines or delivery schedules.",
+      "rationale_zh": "重點在於產品線管理、定價與庫存管控，而非專案時程或交付進度。",
       "competencies": [
         {
           "category": "Knowledge",
           "name_en": "Electronic Component Expertise",
           "name_zh": "電子元件專業知識",
           "evidence_type": "Explicit",
-          "excerpt": "熟悉整流器、二極體類、電晶體等相關元件的產品"
+          "excerpt": "熟悉整流器、二極體類、電晶體等相關元件的產品。"
         },
         {
           "category": "Skills",
-          "name_en": "Pricing Strategy",
-          "name_zh": "價格策略制定",
+          "name_en": "Pricing & Inventory Management",
+          "name_zh": "定價與庫存管理",
           "evidence_type": "Explicit",
-          "excerpt": "制定價格策略及庫存管控"
+          "excerpt": "制定價格策略及庫存管控。"
         },
         {
-          "category": "Skills",
-          "name_en": "Sales Planning",
-          "name_zh": "銷售計畫訂立",
+          "category": "Attitudes",
+          "name_en": "Collaborative Sales Planning",
+          "name_zh": "協作式銷售規劃",
           "evidence_type": "Explicit",
-          "excerpt": "與業務單位及工程單位合作，訂立產品線銷售計劃"
+          "excerpt": "與業務單位及工程單位合作，訂立產品線銷售計劃。"
         }
       ]
     },
@@ -300,30 +300,30 @@
       "posting_date": "20261124",
       "job_description_original": "1. Manage new product initiation and introduction projects, coordinating cross-functional resources and serving as a",
       "job_title_en": "Product Manager",
-      "summary_en": "The role involves leading the introduction of new products by coordinating various internal resources. It acts as a bridge between different departments to ensure successful project initiation.",
-      "summary_zh": "此職位涉及透過協調各種內部資源來領導新產品的導入。它充當不同部門之間的橋樑，以確保專案順利啟動。",
+      "summary_en": "The role involves leading the introduction of new products by managing specific initiation projects. It emphasizes resource coordination and cross-functional leadership to ensure successful product launches.",
+      "summary_zh": "此職位涉及透過管理特定的啟動專案來領導新產品的導入。強調資源協調與跨職能領導，以確保產品成功上市。",
       "classification": "Hybrid",
-      "rationale_en": "The description highlights project initiation and resource coordination, blending product introduction with project management execution.",
-      "rationale_zh": "描述中強調了專案啟動和資源協調，將產品導入與專案管理執行相結合。",
+      "rationale_en": "While titled PM, the description explicitly mentions managing projects and coordinating resources, indicating a mix of product and project management duties.",
+      "rationale_zh": "雖然職稱為 PM，但說明中明確提到管理專案與協調資源，顯示其兼具產品與專案管理的職責。",
       "competencies": [
         {
-          "category": "Skills",
+          "category": "Knowledge",
           "name_en": "New Product Introduction (NPI)",
-          "name_zh": "新產品導入",
+          "name_zh": "新產品導入流程",
           "evidence_type": "Explicit",
           "excerpt": "Manage new product initiation and introduction projects"
         },
         {
           "category": "Skills",
           "name_en": "Cross-functional Coordination",
-          "name_zh": "跨部門協調",
+          "name_zh": "跨職能協調",
           "evidence_type": "Explicit",
           "excerpt": "coordinating cross-functional resources"
         },
         {
           "category": "Attitudes",
-          "name_en": "Collaborative Leadership",
-          "name_zh": "協作領導力",
+          "name_en": "Project Leadership",
+          "name_zh": "專案領導力",
           "evidence_type": "Inferred",
           "excerpt": "serving as a"
         }
@@ -340,32 +340,32 @@
       "posting_date": "20261112",
       "job_description_original": "We are seeking a young-talent product manager to join our product management team and ensure that our products remain",
       "job_title_en": "Junior Product Manager, RF Connectors",
-      "summary_en": "This is an entry-level role focused on maintaining the competitiveness of RF connector products. It targets young talent to support the broader product management team in lifecycle tasks.",
-      "summary_zh": "這是一個初階職位，專注於維持射頻連接器產品的競爭力。目標是招募年輕人才，協助產品管理團隊執行生命週期相關任務。",
+      "summary_en": "This is an entry-level role focused on the RF connector product line within a management team. The primary goal is to maintain product relevance and support the broader product management strategy.",
+      "summary_zh": "這是一個初階職位，專注於管理團隊中的射頻連接器產品線。主要目標是維持產品的相關性並支持整體的產品管理策略。",
       "classification": "PM",
-      "rationale_en": "Despite being a junior role, the focus remains on product-specific management and market relevance.",
-      "rationale_zh": "儘管是初階職位，其重點仍在於特定產品的管理和市場相關性。",
+      "rationale_en": "The role is explicitly part of a product management team and focuses on product maintenance and strategy.",
+      "rationale_zh": "該職位明確屬於產品管理團隊，並專注於產品維護與策略。",
       "competencies": [
         {
           "category": "Knowledge",
-          "name_en": "RF Connector Knowledge",
-          "name_zh": "射頻連接器知識",
+          "name_en": "RF Connector Technology",
+          "name_zh": "射頻連接器技術",
           "evidence_type": "Explicit",
           "excerpt": "Junior Product Manager, RF Connectors"
         },
         {
-          "category": "Attitudes",
-          "name_en": "Growth Mindset",
-          "name_zh": "成長心態",
-          "evidence_type": "Inferred",
-          "excerpt": "seeking a young-talent product manager"
-        },
-        {
           "category": "Skills",
-          "name_en": "Product Maintenance",
-          "name_zh": "產品維護",
+          "name_en": "Product Lifecycle Maintenance",
+          "name_zh": "產品生命週期維護",
           "evidence_type": "Explicit",
           "excerpt": "ensure that our products remain"
+        },
+        {
+          "category": "Attitudes",
+          "name_en": "Growth Mindset for Young Talent",
+          "name_zh": "青年人才成長心態",
+          "evidence_type": "Inferred",
+          "excerpt": "seeking a young-talent product manager"
         }
       ]
     },
@@ -380,25 +380,25 @@
       "posting_date": "20261123",
       "job_description_original": "Metis 是一款面向主觀交易者的跨市場 AI 交易助手，覆蓋加密貨幣、股票與商品領域。我們用 AI 重塑交易者原本散落在多個工具裡的工作流，打造真正 AI Native 的交易工具。\n\n主要職責\n1.規劃與維護產品路線圖：統籌所負責交易模組的功能優先順序與迭代計畫，涵蓋需求整理、原型設計、PRD 撰寫與版本迭代。\n2.交付完整交易功能鏈路：負責 Metis 各個模組的產品設計與上線。\n3.設計 AI 功能與決策邊界：規劃對話式研究、策略推薦、交易計畫生成、持倉監控與復盤，並明確定義哪些環節由 AI 完成、哪些必須由交易者確認。\n4.深度蒐集使用者需求：直接與交易者訪談，觀察真實下單流程與例外處理情境，將業務痛點轉化為清晰的產品規格文件（PRD）與驗收條件。\n5.跨團隊協調：整合 UI、研發、測試與運營團隊，進行產品全生命週期管理，並在工程資源有限時做出合理的優先順序取捨。\n6.定義成效指標：為各模組設立可量測的驗收標準，例如下單成功率、端到端延遲、滑點與成交品質、跟單有效率或關鍵流程完成率，並追蹤上線後表現。\n\n必要條件\n1.交易平台產品經驗：3 年以上產品設計經驗，其中 2 年以上聚焦交易平台（股票、期貨、商品或加密），熟悉下單、成交、風控、資產結算的完整流程。\n2.產品管理實務經驗：能獨立撰寫結構清楚的 PRD、管理產品路線圖、主持需求評審並推動跨團隊按期交付。\n3.技術理解能力：能與研發工程師、數據團隊溝通，理解延遲、訂單狀態機、行情協定、API 接入等技術概念，不需親自寫程式，但不能對技術細節陌生。\n4/需求轉譯能力：能將模糊或互相衝突的業務需求結構化為具體可執行的產品規格，並在工程資源有限時提出有依據的排序方案。\n5.中英文溝通能力：具備以中文主導內部協作、以英文閱讀技術文件並對接交易所或合作夥伴的能力。\n6.對 AI 與交易市場的熱情：具備較強的調研能力、學習能力與好奇心，能自行釐清不熟悉的市場規則。\n\n\n\n\n",
       "job_title_en": "Product Manager (AI Trading)",
-      "summary_en": "This high-level PM role involves designing AI-native trading tools and defining the boundaries between AI and human decision-making. It requires deep domain knowledge in trading platforms and the ability to translate complex user needs into technical PRDs.",
-      "summary_zh": "此高階產品經理職位涉及設計 AI 原生交易工具，並定義 AI 與人類決策之間的邊界。需要深厚的交易平台領域知識，以及將複雜用戶需求轉化為技術 PRD 的能力。",
+      "summary_en": "This high-level PM role focuses on building an AI-native trading assistant across multiple financial markets. It requires deep expertise in trading workflows, AI logic definition, and technical communication with engineering teams.",
+      "summary_zh": "此高階產品經理職位專注於打造跨市場的 AI 原生交易助手。需要深厚的交易工作流專業知識、AI 邏輯定義能力，以及與工程團隊的技術溝通能力。",
       "classification": "PM",
-      "rationale_en": "The role is heavily focused on product discovery, roadmap ownership, and feature definition within a specialized AI domain.",
-      "rationale_zh": "該職位高度專注於特定 AI 領域內的產品探索、藍圖所有權和功能定義。",
+      "rationale_en": "The JD is heavily focused on product design, roadmap planning, PRD writing, and defining AI logic, which are core PM tasks.",
+      "rationale_zh": "工作說明高度集中於產品設計、路線圖規劃、PRD 撰寫及 AI 邏輯定義，皆為 PM 的核心任務。",
       "competencies": [
         {
-          "category": "Skills",
-          "name_en": "AI Feature Design",
-          "name_zh": "AI 功能設計",
-          "evidence_type": "Explicit",
-          "excerpt": "設計 AI 功能與決策邊界"
-        },
-        {
           "category": "Knowledge",
-          "name_en": "Trading Platform Domain",
+          "name_en": "Trading Platform Domain Knowledge",
           "name_zh": "交易平台領域知識",
           "evidence_type": "Explicit",
-          "excerpt": "熟悉下單、成交、風控、資產結算的完整流程"
+          "excerpt": "熟悉下單、成交、風控、資產結算的完整流程。"
+        },
+        {
+          "category": "Skills",
+          "name_en": "AI Feature & Logic Design",
+          "name_zh": "AI 功能與邏輯設計",
+          "evidence_type": "Explicit",
+          "excerpt": "設計 AI 功能與決策邊界：規劃對話式研究、策略推薦、交易計畫生成"
         },
         {
           "category": "Skills",
@@ -408,18 +408,18 @@
           "excerpt": "理解延遲、訂單狀態機、行情協定、API 接入等技術概念"
         },
         {
-          "category": "Skills",
-          "name_en": "Requirement Elicitation",
-          "name_zh": "需求挖掘",
+          "category": "Attitudes",
+          "name_en": "User-Centric Research",
+          "name_zh": "以使用者為中心的調研",
           "evidence_type": "Explicit",
           "excerpt": "直接與交易者訪談，觀察真實下單流程與例外處理情境"
         },
         {
-          "category": "Attitudes",
-          "name_en": "Intellectual Curiosity",
-          "name_zh": "求知慾",
+          "category": "Skills",
+          "name_en": "Data-Driven Performance Tracking",
+          "name_zh": "數據驅動成效追蹤",
           "evidence_type": "Explicit",
-          "excerpt": "具備較強的調研能力、學習能力與好奇心"
+          "excerpt": "定義成效指標：為各模組設立可量測的驗收標準...並追蹤上線後表現。"
         }
       ]
     },
@@ -434,11 +434,11 @@
       "posting_date": "20261118",
       "job_description_original": " A process\no\tManager Product Development NPI and PCN\no\tSupplier engagement and roadmap management\n•\tCoordinate HQ Strategy/",
       "job_title_en": "Staff Product Manager",
-      "summary_en": "This senior-level role focuses on the end-to-end product lifecycle, specifically managing New Product Introduction (NPI) and Process Change Notices (PCN). It requires a strategic mindset to align supplier roadmaps with headquarters' overarching corporate strategies.",
-      "summary_zh": "此資深職位專注於產品全生命週期管理，特別是新產品導入 (NPI) 與變更通知 (PCN) 的執行。該角色需要具備戰略思維，以確保供應商路線圖與總部的公司策略保持一致。",
+      "summary_en": "This role focuses on high-level product lifecycle management, specifically overseeing New Product Introduction (NPI) and Product Change Notifications (PCN). It requires strategic alignment with headquarters and active engagement with suppliers to manage product roadmaps.",
+      "summary_zh": "此職位專注於高階產品生命週期管理，特別是負責新產品導入 (NPI) 與產品變更通知 (PCN)。需與總部策略保持一致，並積極與供應商議合以管理產品藍圖。",
       "classification": "PM",
-      "rationale_en": "The role emphasizes product development strategy, roadmap management, and NPI processes, which are core functions of Product Management.",
-      "rationale_zh": "該職位強調產品開發策略、路線圖管理和 NPI 流程，這些都是產品管理的核心職能。",
+      "rationale_en": "The core responsibilities involve roadmap management, NPI strategy, and HQ coordination, which are central to product management functions.",
+      "rationale_zh": "核心職責涉及藍圖管理、NPI 策略及總部協調，這些都是產品管理職能的核心。",
       "competencies": [
         {
           "category": "Knowledge",
@@ -449,16 +449,16 @@
         },
         {
           "category": "Skills",
-          "name_en": "Supplier Roadmap Alignment",
-          "name_zh": "供應商路線圖對齊",
+          "name_en": "Supplier Roadmap Management",
+          "name_zh": "供應商藍圖管理",
           "evidence_type": "Explicit",
           "excerpt": "Supplier engagement and roadmap management"
         },
         {
-          "category": "Skills",
-          "name_en": "Strategic Coordination",
-          "name_zh": "戰略協調能力",
-          "evidence_type": "Explicit",
+          "category": "Attitudes",
+          "name_en": "Strategic Alignment",
+          "name_zh": "策略一致性",
+          "evidence_type": "Inferred",
           "excerpt": "Coordinate HQ Strategy"
         }
       ]
@@ -473,24 +473,24 @@
       "salary_display": "Not provided",
       "posting_date": "20261124",
       "job_description_original": "1. 擔任Product Manager角色,有能力與客戶溝通,進而設定團隊目標, 協同前進.\n2. 熟悉理解EE/ME/SW/TD...等研發成員工作日常,有能力與研發同仁進行專案日常溝通,掌握進度.\n3. 熟悉工廠運作邏輯,有能力與工廠FPM",
-      "job_title_en": "Product Manager (PM)_15742",
-      "summary_en": "This position acts as a bridge between clients and technical R&D teams, requiring a deep understanding of multi-disciplinary engineering workflows. The focus is on progress tracking and factory coordination to ensure project delivery.",
-      "summary_zh": "此職位擔任客戶與研發團隊之間的橋樑，需要深入了解跨領域工程工作流程。重點在於進度追蹤與工廠協調，以確保專案順利交付。",
+      "job_title_en": "Product Manager (Technical Coordination)",
+      "summary_en": "This position acts as a bridge between customers and multi-disciplinary R&D teams including EE, ME, and Software. It emphasizes daily progress tracking and operational coordination with factory teams to ensure project delivery.",
+      "summary_zh": "此職位擔任客戶與電子、機構、軟體等跨領域研發團隊之間的橋樑。強調日常進度追蹤以及與工廠團隊的運作協調，以確保專案順利交付。",
       "classification": "Hybrid",
-      "rationale_en": "While titled PM, the description heavily emphasizes project management tasks like progress tracking and cross-functional R&D coordination.",
-      "rationale_zh": "雖然職稱為 PM，但工作描述強調了進度掌握與跨部門研發協調等專案管理任務。",
+      "rationale_en": "While titled PM, the emphasis on progress tracking, R&D daily communication, and factory operations aligns heavily with Project Management (PjM) duties.",
+      "rationale_zh": "雖然職稱為 PM，但強調進度追蹤、研發日常溝通及工廠運作，這與專案管理 (PjM) 的職責高度契合。",
       "competencies": [
         {
           "category": "Skills",
-          "name_en": "Cross-functional R&D Communication",
-          "name_zh": "跨領域研發溝通",
+          "name_en": "Cross-Functional R&D Coordination",
+          "name_zh": "跨領域研發協調",
           "evidence_type": "Explicit",
           "excerpt": "熟悉理解EE/ME/SW/TD...等研發成員工作日常"
         },
         {
           "category": "Skills",
           "name_en": "Project Progress Control",
-          "name_zh": "專案進度控制",
+          "name_zh": "專案進度掌控",
           "evidence_type": "Explicit",
           "excerpt": "有能力與研發同仁進行專案日常溝通,掌握進度"
         },
@@ -514,30 +514,30 @@
       "posting_date": "20261111",
       "job_description_original": " 1. 產品企劃與產品藍圖規劃\n•\t負責產品企劃與產品發展方向之規劃。\n•\t制定產品策略、產品 Roadmap 及中長期產品發展藍圖。\n•\t根據市場趨勢、客戶需求、競爭環境及公司策略，規劃產品發展方向與優先順序。\n•\t負責 R0 Product",
       "job_title_en": "Product Manager",
-      "summary_en": "This role is centered on high-level product planning and strategic roadmap development based on market and competitive analysis. It involves defining the long-term direction and prioritization of product features.",
-      "summary_zh": "此職位以高階產品規劃和基於市場與競爭分析的戰略路線圖開發為中心。它涉及定義產品功能的長期方向和優先順序。",
+      "summary_en": "This role is dedicated to strategic product planning and the creation of long-term roadmaps based on market trends and customer needs. It involves defining product priorities and strategies from the early R0 stage.",
+      "summary_zh": "此職位致力於策略性產品企劃，並根據市場趨勢與客戶需求制定中長期藍圖。工作內容包含從 R0 階段開始定義產品優先順序與發展策略。",
       "classification": "PM",
-      "rationale_en": "The job description focuses entirely on product strategy, roadmap planning, and market-driven prioritization.",
-      "rationale_zh": "工作描述完全集中在產品策略、路線圖規劃和市場驅動的優先順序設定。",
+      "rationale_en": "The job description focuses entirely on planning, strategy, and roadmap development, which are quintessential PM tasks.",
+      "rationale_zh": "職位描述完全集中於規劃、策略及藍圖開發，這是典型的產品經理任務。",
       "competencies": [
         {
           "category": "Skills",
-          "name_en": "Product Roadmap Formulation",
-          "name_zh": "產品路線圖制定",
+          "name_en": "Product Roadmap Planning",
+          "name_zh": "產品藍圖規劃",
           "evidence_type": "Explicit",
           "excerpt": "制定產品策略、產品 Roadmap 及中長期產品發展藍圖"
         },
         {
           "category": "Knowledge",
-          "name_en": "Market and Competitive Analysis",
-          "name_zh": "市場與競爭分析",
+          "name_en": "Market Trend Analysis",
+          "name_zh": "市場趨勢分析",
           "evidence_type": "Explicit",
           "excerpt": "根據市場趨勢、客戶需求、競爭環境及公司策略"
         },
         {
-          "category": "Attitudes",
+          "category": "Skills",
           "name_en": "Strategic Prioritization",
-          "name_zh": "戰略優先級排序",
+          "name_zh": "策略性優先順序制定",
           "evidence_type": "Explicit",
           "excerpt": "規劃產品發展方向與優先順序"
         }
@@ -554,11 +554,11 @@
       "posting_date": "20261124",
       "job_description_original": " diverse marketing channels.\n3. Develop product positioning in the global market.\n4. Setup product MSRP, selling strategy, and",
       "job_title_en": "USA Product Marketing Manager",
-      "summary_en": "This role focuses on the commercial success of products in the global market through effective positioning and pricing strategies. It requires managing diverse marketing channels to drive sales performance.",
-      "summary_zh": "此職位專注於透過有效的定位和定價策略實現產品在全球市場的商業成功。它需要管理多樣化的行銷管道以推動銷售業績。",
-      "classification": "PM",
-      "rationale_en": "The focus is on product marketing, positioning, and pricing strategy, which are key components of the Product Manager/Product Marketing Manager domain.",
-      "rationale_zh": "重點在於產品行銷、定位和定價策略，這是產品經理/產品行銷經理領域的關鍵組成部分。",
+      "summary_en": "This position focuses on the commercialization and market positioning of products within the global market. Key responsibilities include managing marketing channels, setting MSRP, and defining selling strategies.",
+      "summary_zh": "此職位專注於產品在全球市場的商業化與市場定位。主要職責包括管理行銷通路、設定建議零售價 (MSRP) 以及定義銷售策略。",
+      "classification": "Other",
+      "rationale_en": "The focus is strictly on marketing, pricing, and sales strategy rather than product development or project execution.",
+      "rationale_zh": "重點完全在於行銷、定價與銷售策略，而非產品開發或專案執行。",
       "competencies": [
         {
           "category": "Skills",
@@ -569,16 +569,16 @@
         },
         {
           "category": "Knowledge",
-          "name_en": "Pricing and Selling Strategy",
-          "name_zh": "定價與銷售策略",
+          "name_en": "Pricing Strategy and MSRP Setup",
+          "name_zh": "定價策略與 MSRP 設定",
           "evidence_type": "Explicit",
           "excerpt": "Setup product MSRP, selling strategy"
         },
         {
           "category": "Skills",
           "name_en": "Marketing Channel Management",
-          "name_zh": "行銷管道管理",
-          "evidence_type": "Explicit",
+          "name_zh": "行銷通路管理",
+          "evidence_type": "Inferred",
           "excerpt": "diverse marketing channels"
         }
       ]
@@ -594,11 +594,11 @@
       "posting_date": "20261112",
       "job_description_original": "A.\tGlobal Channel partner development and management.\nB.\tDevelop price strategy, product value proposition and daily price",
       "job_title_en": "Global Product Manager",
-      "summary_en": "This position manages global channel partners and defines the product's value proposition to ensure market competitiveness. It involves daily price management and the development of international pricing strategies.",
-      "summary_zh": "此職位管理全球通路合作夥伴，並定義產品的價值主張以確保市場競爭力。它涉及日常價格管理和國際定價策略的開發。",
+      "summary_en": "This role centers on global channel development and the creation of product value propositions. It involves managing pricing strategies and daily price adjustments to maintain market competitiveness.",
+      "summary_zh": "此職位核心在於全球通路開發與產品價值主張的建立。工作內容包含管理定價策略與每日價格調整，以維持市場競爭力。",
       "classification": "PM",
-      "rationale_en": "The role deals with value propositions, pricing strategies, and channel development, which are core outbound product management responsibilities.",
-      "rationale_zh": "該角色涉及價值主張、定價策略和通路開發，這些是核心的外向型產品管理職責。",
+      "rationale_en": "The responsibility for value propositions and pricing strategy falls under the commercial side of product management.",
+      "rationale_zh": "負責價值主張與定價策略屬於產品管理中偏向商業面的職責。",
       "competencies": [
         {
           "category": "Skills",
@@ -609,15 +609,15 @@
         },
         {
           "category": "Skills",
-          "name_en": "Value Proposition Design",
-          "name_zh": "價值主張設計",
+          "name_en": "Value Proposition Development",
+          "name_zh": "價值主張開發",
           "evidence_type": "Explicit",
           "excerpt": "Develop price strategy, product value proposition"
         },
         {
           "category": "Knowledge",
-          "name_en": "Global Pricing Management",
-          "name_zh": "全球定價管理",
+          "name_en": "Daily Pricing Management",
+          "name_zh": "日常定價管理",
           "evidence_type": "Explicit",
           "excerpt": "daily price"
         }
@@ -634,11 +634,11 @@
       "posting_date": "20261118",
       "job_description_original": "[About the Role]\n\nAs our Firmware Product Manager in the Embedded System Division, you'll own the firmware behind ViewSonic",
       "job_title_en": "Firmware Product Manager, Education Solutions",
-      "summary_en": "This role focuses on the strategic ownership of firmware within the Embedded System Division, specifically for education-focused hardware solutions. It requires a deep understanding of the firmware lifecycle to drive product development and integration.",
-      "summary_zh": "此職位專注於嵌入式系統部門中教育解決方案的韌體產品策略。需要對韌體開發生命週期有深入了解，以推動產品開發與整合。",
+      "summary_en": "This role focuses on the lifecycle management of firmware for embedded systems within the education sector. It requires a blend of technical understanding of firmware and product ownership to drive ViewSonic's hardware-software integration.",
+      "summary_zh": "此職位專注於教育解決方案中嵌入式系統的韌體產品生命週期管理。需要結合對韌體技術的理解與產品所有權，以推動 ViewSonic 的硬體與軟體整合。",
       "classification": "PM",
-      "rationale_en": "The role is explicitly defined as owning the firmware product and sits within a product division, focusing on product strategy rather than just project execution.",
-      "rationale_zh": "該職位明確定義為負責韌體產品所有權，並隸屬於產品部門，專注於產品策略而非僅是專案執行。",
+      "rationale_en": "The title and description explicitly state 'Product Manager' and emphasize 'owning' the firmware product within a specific division.",
+      "rationale_zh": "職稱與說明明確指出為「產品經理」，並強調在特定部門中「擁有」並負責韌體產品。",
       "competencies": [
         {
           "category": "Knowledge",
@@ -674,31 +674,31 @@
       "posting_date": "20261117",
       "job_description_original": " Senior Product Manager to own the software features, data insights, and ML capabilities of our in-store AI system. Every Berry",
       "job_title_en": "Senior Product Manager",
-      "summary_en": "A senior-level position responsible for the software roadmap and ML capabilities of AI-driven retail systems. The focus is on leveraging data insights to enhance product features and user experience.",
-      "summary_zh": "這是一個資深職位，負責 AI 驅動零售系統的軟體藍圖與機器學習能力。重點在於利用數據洞察來增強產品功能與用戶體驗。",
+      "summary_en": "A senior-level role dedicated to managing AI-driven software features and machine learning capabilities for retail environments. The position emphasizes data-driven insights and product ownership of complex AI systems.",
+      "summary_zh": "此資深職位專注於管理零售環境中 AI 驅動的軟體功能與機器學習能力。該職位強調數據驅動的洞察力以及對複雜 AI 系統的產品所有權。",
       "classification": "PM",
-      "rationale_en": "The role emphasizes owning software features and product capabilities, which are core responsibilities of a Product Manager.",
-      "rationale_zh": "該職位強調對軟體功能和產品能力的擁有權，這是產品經理的核心職責。",
+      "rationale_en": "The role is centered on owning software features and ML capabilities, which are core product management responsibilities.",
+      "rationale_zh": "該職位核心在於擁有軟體功能與機器學習能力，這是產品管理的關鍵職責。",
       "competencies": [
         {
           "category": "Knowledge",
           "name_en": "Machine Learning Capabilities",
-          "name_zh": "機器學習應用能力",
+          "name_zh": "機器學習能力應用",
           "evidence_type": "Explicit",
           "excerpt": "ML capabilities of our in-store AI system"
         },
         {
           "category": "Skills",
-          "name_en": "Data-Driven Decision Making",
-          "name_zh": "數據驅動決策",
+          "name_en": "Data Insight Management",
+          "name_zh": "數據洞察管理",
           "evidence_type": "Explicit",
           "excerpt": "own the software features, data insights"
         },
         {
           "category": "Knowledge",
-          "name_en": "AI System Architecture",
-          "name_zh": "AI 系統架構",
-          "evidence_type": "Inferred",
+          "name_en": "In-store AI Systems",
+          "name_zh": "店內 AI 系統",
+          "evidence_type": "Explicit",
           "excerpt": "in-store AI system"
         }
       ]
@@ -714,19 +714,12 @@
       "posting_date": "20261123",
       "job_description_original": "【Position Impact】\n作為應收帳務管理團隊的管理角色，您將透過精準的數據分析與策略規劃，制定高效的帳務回收流程。除了帶領內部團隊協助客戶排除繳款困難，您亦需定期檢視並優化委外合作單位的執行成效。透過維護用戶的電池交換權益，確保 Gogoro 整體能源網絡的穩健運作。\n\n【Responsibilities】\n1. 策略規劃與流程優化：規劃並優化應收帳務之催收歷程與客戶溝通策略，制定各階段的行動方案，以提升整體案件回收率並維持良好的客戶體驗。\n2. 數據分析與成效追蹤：定期追蹤並分析帳務回收狀況、案件進度及客群樣貌，產出視覺化報表與洞察報告，作為決策與策略調整的依據。\n3. 團隊帶領與委外管理：帶領並培育內部作業團隊，同時負責監督與維護委外合作單位的作業品質及結果，確保內外部專案運作順暢。\n\n【Requirements】\n1. 工作經歷： 具備 5 年以上催收管理或客服團隊管理經驗，熟悉應收帳務管理流程。\n2. 卓越的管理與溝通力：具備跨部門協調、團隊帶領及委外廠商管理經驗，具優異的溝通技巧。\n3.  清晰的邏輯與分析力：對數據敏感，具備良好的資料分析能力，能從數據發掘問題並提出改善方案。\n4. 良好的抗壓與適應力：具備良好的自我管理能力，在快節奏且充滿挑戰的環境仍能保持正向樂觀與彈性。\n5. 個人特質：思緒清晰、誠信正直，具備高度的責任感與團隊協作精神。\n",
       "job_title_en": "Collections Program Manager",
-      "summary_en": "This role involves managing the strategic lifecycle of accounts receivable and debt collection processes. It combines data analysis with vendor and team management to optimize financial recovery and customer experience.",
-      "summary_zh": "此職位涉及應收帳款與催收流程的策略生命週期管理。結合數據分析、委外廠商管理與團隊領導，以優化財務回收與客戶體驗。",
+      "summary_en": "This program management role oversees the collections process and strategy for Gogoro's energy network. It involves high-level data analysis, vendor management, and internal team leadership to optimize recovery rates.",
+      "summary_zh": "此專案管理職位負責監督 Gogoro 能源網絡的帳務回收流程與策略。涉及高階數據分析、委外廠商管理及內部團隊領導，以優化回收率。",
       "classification": "PjM",
-      "rationale_en": "The role focuses on managing a specific program/process (Collections) and optimizing operational workflows rather than a technical product.",
-      "rationale_zh": "該職位專注於管理特定的計畫/流程（催收），並優化營運工作流，而非技術性產品。",
+      "rationale_en": "The role manages a specific business program (Collections) involving process optimization and vendor management rather than a product lifecycle.",
+      "rationale_zh": "該職位管理特定的業務計畫（催收），涉及流程優化與供應商管理，而非產品生命週期。",
       "competencies": [
-        {
-          "category": "Skills",
-          "name_en": "Strategic Process Optimization",
-          "name_zh": "策略性流程優化",
-          "evidence_type": "Explicit",
-          "excerpt": "規劃並優化應收帳務之催收歷程與客戶溝通策略"
-        },
         {
           "category": "Skills",
           "name_en": "Outsourcing Management",
@@ -735,18 +728,25 @@
           "excerpt": "負責監督與維護委外合作單位的作業品質及結果"
         },
         {
-          "category": "Attitudes",
-          "name_en": "Resilience and Adaptability",
-          "name_zh": "抗壓性與適應力",
+          "category": "Knowledge",
+          "name_en": "Collections Strategy Planning",
+          "name_zh": "催收策略規劃",
           "evidence_type": "Explicit",
-          "excerpt": "在快節奏且充滿挑戰的環境仍能保持正向樂觀與彈性"
+          "excerpt": "規劃並優化應收帳務之催收歷程與客戶溝通策略"
         },
         {
-          "category": "Knowledge",
-          "name_en": "Data Visualization and Reporting",
-          "name_zh": "數據視覺化與報表分析",
+          "category": "Skills",
+          "name_en": "Data Visualization & Reporting",
+          "name_zh": "數據視覺化與報表產出",
           "evidence_type": "Explicit",
           "excerpt": "產出視覺化報表與洞察報告"
+        },
+        {
+          "category": "Attitudes",
+          "name_en": "Integrity and Responsibility",
+          "name_zh": "誠信正直與責任感",
+          "evidence_type": "Explicit",
+          "excerpt": "思緒清晰、誠信正直，具備高度的責任感"
         }
       ]
     },
@@ -761,11 +761,11 @@
       "posting_date": "20261119",
       "job_description_original": " retail systems).\n\n七、Project & Change Management\n1. Plan and execute IT projects such as system migrations, upgrades, and new",
       "job_title_en": "IT Network & Systems Project Lead",
-      "summary_en": "This position bridges IT infrastructure maintenance with project management for system migrations and upgrades. It requires technical expertise in retail systems combined with the ability to plan and execute complex IT changes.",
-      "summary_zh": "此職位結合了 IT 基礎設施維護與系統遷移、升級的專案管理。需要具備零售系統的技術專業，並有能力規劃與執行複雜的 IT 變更。",
+      "summary_en": "This position integrates IT infrastructure management with project execution for system migrations and upgrades. It requires technical proficiency in networks and systems alongside change management capabilities.",
+      "summary_zh": "此職位將 IT 基礎設施管理與系統遷移及升級的專案執行相結合。需要具備網路與系統的技術熟練度，以及變更管理能力。",
       "classification": "Hybrid",
-      "rationale_en": "The job description covers both technical IT system management and the planning/execution of specific IT projects.",
-      "rationale_zh": "工作說明同時涵蓋了技術性的 IT 系統管理以及特定 IT 專案的規劃與執行。",
+      "rationale_en": "The role combines technical IT system/network maintenance with project and change management responsibilities.",
+      "rationale_zh": "該職位結合了技術性的 IT 系統/網路維護與專案及變更管理的職責。",
       "competencies": [
         {
           "category": "Knowledge",
@@ -779,14 +779,14 @@
           "name_en": "Project & Change Management",
           "name_zh": "專案與變更管理",
           "evidence_type": "Explicit",
-          "excerpt": "Plan and execute IT projects such as system migrations"
+          "excerpt": "Plan and execute IT projects such as system migrations, upgrades"
         },
         {
           "category": "Skills",
-          "name_en": "System Migration Planning",
-          "name_zh": "系統遷移規劃",
+          "name_en": "System Migration Execution",
+          "name_zh": "系統遷移執行",
           "evidence_type": "Explicit",
-          "excerpt": "upgrades, and new"
+          "excerpt": "system migrations, upgrades"
         }
       ]
     },
@@ -801,11 +801,11 @@
       "posting_date": "20261124",
       "job_description_original": "We're looking for a Project Manager with a passion for software development and expertise in Agile methodologies. Your role",
       "job_title_en": "Software Project Manager",
-      "summary_en": "A dedicated project management role focused on software development using Agile methodologies. The primary goal is to facilitate the development process and ensure successful project delivery.",
-      "summary_zh": "這是一個專門的專案管理職位，專注於使用敏捷開發方法的軟體開發。主要目標是促進開發流程並確保專案成功交付。",
+      "summary_en": "A software-focused project management role emphasizing Agile methodologies and development workflows. The candidate will lead software projects from inception to delivery within a collaborative environment.",
+      "summary_zh": "這是一個專注於軟體的專案管理職位，強調敏捷開發方法論與開發流程。候選人將在協作環境中領導軟體專案從啟動到交付。",
       "classification": "PjM",
-      "rationale_en": "The description focuses entirely on the execution of software projects and the application of Agile methodologies.",
-      "rationale_zh": "工作說明完全專注於軟體專案的執行以及敏捷開發方法的應用。",
+      "rationale_en": "The description focuses on the execution of software development projects using Agile methodologies.",
+      "rationale_zh": "說明內容專注於使用敏捷方法論執行軟體開發專案。",
       "competencies": [
         {
           "category": "Knowledge",
@@ -816,17 +816,17 @@
         },
         {
           "category": "Knowledge",
-          "name_en": "Software Development Lifecycle (SDLC)",
+          "name_en": "Software Development Lifecycle",
           "name_zh": "軟體開發生命週期",
-          "evidence_type": "Explicit",
+          "evidence_type": "Inferred",
           "excerpt": "passion for software development"
         },
         {
           "category": "Attitudes",
-          "name_en": "Proactive Problem Solving",
-          "name_zh": "主動解決問題",
-          "evidence_type": "Inferred",
-          "excerpt": "Your role"
+          "name_en": "Passion for Software Development",
+          "name_zh": "對軟體開發的熱情",
+          "evidence_type": "Explicit",
+          "excerpt": "passion for software development"
         }
       ]
     },
@@ -841,36 +841,29 @@
       "posting_date": "20261120",
       "job_description_original": "加入我們，打造技術與創新的未來！\n\n我們的專案橫跨新創企業、AI 智能應用、電商平台、金融機構、大型系統整合廠商及知名科技公司等領域，提供軟體工程師深入參與多元專案的舞台，幫助你在實戰中快速累積經驗，鍛鍊技術實力與解決問題的能力。\n\n在這裡，你不只是寫程式的工程師，而是能與團隊共同創造價值的關鍵推動者。\n\n我們正在尋找主動積極、細心負責的你，一起加入我們的大家庭。\n無論你是想挑戰更多元的專案，還是期望成為影響未來技術的創新者，這裡都將是你理想的舞台。 \n\n\n\n【工作內容】\n1. 具完整專案執行經驗。\n2. 制定開發計劃，監控專案進度及質量。\n3. 分析並理解客戶需求，轉化為具體的技術規格和功能需求。\n4. 領導軟體開發團隊，分配工作任務，指導團隊成員完成工作。\n5. 進行風險評估並制定風險管理對策，確保專案順利推進。\n6. 與各相關部門協調，確保資源的有效利用及問題的及時解決。\n7. 監督軟體測試流程，確保軟體產品符合既定標準和需求。\n8. 負責專案相關文檔的編寫及維護，保證文檔的完整性和準確性。\n9. 與政府標案經驗者佳（含投標、備標、服務建議書撰寫…等等內容）。\n\n",
       "job_title_en": "Software Project Manager",
-      "summary_en": "This role focuses on the full software development lifecycle, bridging the gap between client requirements and technical execution. It requires a blend of technical specification writing, risk management, and experience with government procurement processes.",
-      "summary_zh": "此職位專注於完整的軟體開發生命週期，負責將客戶需求轉化為技術規格並確保執行。除了進度與風險控管，還需具備政府標案經驗與跨部門協調能力。",
+      "summary_en": "This role focuses on leading software development teams across diverse domains like AI, E-commerce, and Fintech. It requires a blend of technical requirement analysis and project lifecycle management, including government bidding processes.",
+      "summary_zh": "此職位專注於領導跨領域（如 AI、電商、金融）的軟體開發團隊。工作內容結合了技術需求分析與專案生命週期管理，並包含政府標案的處理。",
       "classification": "Hybrid",
-      "rationale_en": "The role involves both product-oriented tasks like requirement analysis/technical specification and project-oriented tasks like schedule monitoring and risk management.",
-      "rationale_zh": "該職位同時包含產品導向的任務（如需求分析與技術規格轉化）以及專案導向的任務（如進度監控與風險管理）。",
+      "rationale_en": "The role requires both defining technical specifications (Product Management) and monitoring project progress/risk (Project Management).",
+      "rationale_zh": "該職位既需要定義技術規格（產品管理），也需要監控專案進度與風險（專案管理）。",
       "competencies": [
         {
           "category": "Knowledge",
-          "name_en": "Requirement Engineering",
-          "name_zh": "需求工程",
+          "name_en": "Technical Specification Analysis",
+          "name_zh": "技術規格分析",
           "evidence_type": "Explicit",
           "excerpt": "分析並理解客戶需求，轉化為具體的技術規格和功能需求。"
         },
         {
           "category": "Skills",
-          "name_en": "Risk Management",
-          "name_zh": "風險管理",
+          "name_en": "Risk Management and Mitigation",
+          "name_zh": "風險管理與對策",
           "evidence_type": "Explicit",
           "excerpt": "進行風險評估並制定風險管理對策，確保專案順利推進。"
         },
         {
-          "category": "Knowledge",
-          "name_en": "Government Procurement",
-          "name_zh": "政府採購標案",
-          "evidence_type": "Explicit",
-          "excerpt": "與政府標案經驗者佳（含投標、備標、服務建議書撰寫…等等內容）。"
-        },
-        {
           "category": "Attitudes",
-          "name_en": "Proactive Responsibility",
+          "name_en": "Proactive and Responsible",
           "name_zh": "主動積極與負責",
           "evidence_type": "Explicit",
           "excerpt": "我們正在尋找主動積極、細心負責的你"
@@ -888,30 +881,30 @@
       "posting_date": "20261123",
       "job_description_original": "工作職責：\n1.\t帶領團隊內所有專案，對接客戶，及時溝通專案進度並轉化至內部；\n2.\t組織完成新產品開發與導入，涵蓋概念、樣品、試產至量產，並管理專案實施與關鍵節點評審；\n3.\t主導工程端對客事宜，包括 DFM 審核、各類驗證計畫與報告跟進；\n4.\t與客戶即時溝通圖紙、工藝等問題，管控專案難點與風險點；\n5.\t主導設計/工程團隊會議，包含準備、主持、記錄與落實跟進；\n6.\t監督與控制專案特性，協調資源，控管風險與品質，確保達成開發目標。\n\n",
       "job_title_en": "NPI Project Manager",
-      "summary_en": "This position is centered on New Product Introduction (NPI) within a manufacturing context, managing the transition from concept to mass production. It emphasizes technical coordination, DFM reviews, and client-facing communication regarding engineering specifications.",
-      "summary_zh": "此職位核心為製造業的新產品導入 (NPI)，管理從概念、樣品到量產的轉化過程。重點在於技術協調、DFM 審核以及針對工程規格的客戶溝通。",
+      "summary_en": "A hardware-centric project management role focusing on New Product Introduction (NPI) from concept to mass production. It emphasizes technical communication regarding DFM and engineering validation with clients.",
+      "summary_zh": "這是一個以硬體為中心的專案管理職位，專注於從概念到量產的新產品導入（NPI）。強調與客戶進行 DFM 和工程驗證方面的技術溝通。",
       "classification": "PjM",
-      "rationale_en": "The focus is strictly on the execution of the product development lifecycle and meeting manufacturing milestones rather than defining product strategy.",
-      "rationale_zh": "職責集中於執行產品開發生命週期並達成製造里程碑，而非定義產品策略。",
+      "rationale_en": "The focus is entirely on the execution of the product development lifecycle, resource coordination, and milestone tracking.",
+      "rationale_zh": "重點完全在於產品開發生命週期的執行、資源協調和里程碑追蹤。",
       "competencies": [
         {
           "category": "Knowledge",
-          "name_en": "New Product Introduction (NPI)",
-          "name_zh": "新產品導入",
+          "name_en": "New Product Introduction (NPI) Lifecycle",
+          "name_zh": "新產品導入流程",
           "evidence_type": "Explicit",
           "excerpt": "組織完成新產品開發與導入，涵蓋概念、樣品、試產至量產"
         },
         {
           "category": "Skills",
-          "name_en": "Design for Manufacturing (DFM) Review",
-          "name_zh": "可製造性設計審核",
+          "name_en": "Engineering Communication (DFM)",
+          "name_zh": "工程溝通 (DFM)",
           "evidence_type": "Explicit",
-          "excerpt": "主導工程端對客事宜，包括 DFM 審核"
+          "excerpt": "主導工程端對客事宜，包括 DFM 審核、各類驗證計畫與報告跟進"
         },
         {
-          "category": "Skills",
-          "name_en": "Stakeholder Communication",
-          "name_zh": "利害關係人溝通",
+          "category": "Attitudes",
+          "name_en": "Risk and Difficulty Control",
+          "name_zh": "風險與難點管控意識",
           "evidence_type": "Explicit",
           "excerpt": "與客戶即時溝通圖紙、工藝等問題，管控專案難點與風險點"
         }
@@ -928,32 +921,32 @@
       "posting_date": "20261124",
       "job_description_original": "新事業團隊正在推動「AI 驅動的客製化製造平台」，讓客戶透過平台提出客製化商品需求，再串接外部供應商生產及出貨。商品可涵蓋服飾、紙盒、袋類、公仔及其他民生消費商品。我們需要一位能掌握進度、協調內外部資源，推動平台建置及營運流程落地的專案經理。\n\n工作內容\n• 負責平台建置及相關營運專案的規劃、時程、工作分工與進度追蹤，確保各階段事項按計畫完成。\n• 協調平台技術、設計、業務、供應鏈及外部合作夥伴，釐清需求、工作界面、交付項目與驗收標準。\n• 推動平台接單、商品客製化需求確認、報價、委外生產、品質確認及出貨等作業流程的建立與串接。\n• 主持或參與專案會議，追蹤待辦、風險、問題與改善措施，協助排除跨部門執行障礙。\n• 配合不同商品類別的導入需求，協調打樣、供應商配合、流程測試及上線準備。\n",
       "job_title_en": "Platform Operations Project Manager",
-      "summary_en": "This role manages the construction and operational rollout of an AI-driven manufacturing platform. It requires coordinating between technical platform development and physical supply chain logistics to ensure a seamless order-to-delivery flow.",
-      "summary_zh": "此職位負責 AI 驅動製造平台的建置與營運落地。需要協調技術開發與實體供應鏈物流，以確保從接單到出貨的流程順暢。",
+      "summary_en": "This position involves building an AI-driven manufacturing platform and coordinating between technical teams and external suppliers. It requires establishing operational workflows for customized product orders and supply chain integration.",
+      "summary_zh": "此職位涉及建立 AI 驅動的製造平台，並在技術團隊與外部供應商之間進行協調。需要為客製化商品訂單和供應鏈整合建立營運流程。",
       "classification": "Hybrid",
-      "rationale_en": "The role combines platform product planning (defining workflows and requirements) with project execution (tracking progress and coordinating suppliers).",
-      "rationale_zh": "該職位結合了平台產品規劃（定義流程與需求）以及專案執行（追蹤進度與協調供應商）。",
+      "rationale_en": "The role involves both defining the platform's operational logic (PM) and managing the execution of platform construction and supply chain logistics (PjM).",
+      "rationale_zh": "該職位涉及定義平台營運邏輯（PM）以及管理平台建設和供應鏈物流的執行（PjM）。",
       "competencies": [
         {
-          "category": "Skills",
-          "name_en": "Cross-functional Coordination",
-          "name_zh": "跨職能協調",
-          "evidence_type": "Explicit",
-          "excerpt": "協調平台技術、設計、業務、供應鏈及外部合作夥伴"
-        },
-        {
           "category": "Knowledge",
-          "name_en": "Operational Process Design",
-          "name_zh": "營運流程設計",
+          "name_en": "Supply Chain and Operations Workflow",
+          "name_zh": "供應鏈與營運流程",
           "evidence_type": "Explicit",
           "excerpt": "推動平台接單、商品客製化需求確認、報價、委外生產、品質確認及出貨等作業流程的建立與串接。"
         },
         {
           "category": "Skills",
-          "name_en": "Progress Tracking",
-          "name_zh": "進度追蹤",
+          "name_en": "Cross-functional Resource Coordination",
+          "name_zh": "跨部門資源協調",
           "evidence_type": "Explicit",
-          "excerpt": "負責平台建置及相關營運專案的規劃、時程、工作分工與進度追蹤"
+          "excerpt": "協調平台技術、設計、業務、供應鏈及外部合作夥伴，釐清需求、工作界面、交付項目與驗收標準。"
+        },
+        {
+          "category": "Attitudes",
+          "name_en": "Problem-solving and Barrier Removal",
+          "name_zh": "問題解決與障礙排除",
+          "evidence_type": "Explicit",
+          "excerpt": "追蹤待辦、風險、問題與改善措施，協助排除跨部門執行障礙。"
         }
       ]
     },
@@ -968,39 +961,32 @@
       "posting_date": "20261111",
       "job_description_original": "【關於這份工作】\n在職掘，我們相信，教育不只是知識的傳遞，更是陪伴孩子透過真實體驗，認識自己的興趣、能力與未來的各種可能性。\n\n我們透過職業體驗、探索營隊與多元教育活動，讓孩子在實際參與、動手嘗試的過程中，逐步發現自己的方向。\n\n我們正在尋找一位具備專案統籌能力、良好溝通協調能力，並且對教育充滿熱忱的專案經理，你將負責從專案規劃、跨部門協作到現場執行與成果檢討，確保每個專案都能在預定時程與資源內順利完成。\n\n【工作職責】\n1. 專案規劃與執行管理\n負責 B2C 教育營隊、B2B 企業合作等專案的整體規劃與執行，包含專案時程安排、預算控管、人力配置及進度追蹤，並依據執行狀況即時調整策略、解決問題，確保專案順利推進並達成預期目標。\n\n2. 內部行政對接與跨部門協作\n擔任專案主要統籌窗口，與課程企劃、行銷、行政夥伴密切合作，整合各部門需求、協調工作分工與資源配置，確保資訊傳遞清楚、團隊合作順暢，並持續優化內部作業流程與執行效率。\n\n3. 活動／課程設計審核與品質管理\n依據專案目標、學生年齡及學習需求，審核活動企劃、課程設計與現場執行流程，並整合教學與營隊現場執行需求，透過活動成效及參與者回饋，持續提升課程品質與學習體驗。\n\n【我們期待的能力與經驗 】\n1. 積極主動，具備問題解決與應變能力： 擁有 3 年以上專案管理、教育活動、課程企劃等相關工作經驗，能預先評估活動風險、建立應變備案，迅速掌握問題、協調資源並提出可行的解決方案。\n\n2. 善於統籌，推動團隊達成目標：具備專案規劃與進度管理能力，能獨立制定執行時程、工作分工、預算規劃及成果指標，運用 Google Workspace 、AI 工具協作等方式，追蹤任務進度，並有效協調課程、行銷、行政及外部合作夥伴，確保專案如期完成。\n\n3. 獨立思考，具備判斷與決策能力：能依據專案目標、預算成本、執行時程及人力資源等條件，評估不同方案的可行性與優先順序，並透過有效溝通整合團隊意見，做出適當決策。\n\n加分條件：\n・曾獨立統籌教育營隊、大型實體活動、企業合作、政府標案或跨組織合作專案\n・具備跨部門團隊管理、外部合作協調或專案作業流程優化經驗\n・具備專案預算編列、成本控管、資源配置及成果結案經驗\n・熟悉 AI 工具應用，或擁有將工作流程自動化經驗\n\n【應徵細節】\n・工作時間： 平日上午九點半至下午六點半（隨到隨審）\n・工作地點： 台北市中正區許昌街 24 號 5 樓（台北車站 M8 出口步行 1 分鐘／島輝國際教育股份有限公司）\n・薪資待遇： 月薪 40,000－60,000  元（實際薪資將依過往資歷與實戰能力面議）\n・福利內容：\n＃勞健保 ＃內外部培訓與閱讀學習補助 ＃擁有高度決策空間，親手打造品牌與教育活動的影響力 ＃彈性補休制度（寒暑假或假日活動期間）\n\n\n【徵才三階段流程】\n\n我們重視每一位候選人的時間，也希望透過嚴謹的流程尋找最契合的夥伴。\n\n第一階段：履歷篩選\n・應徵方式：請將中文履歷寄至 vocationworkshop@gmail.com。\n・信件主旨：職掘｜專案經理申請｜[申請人姓名] \n・信中附上：\n   1. 中文履歷一份\n   2. 加分附件：得依各職位內容檢附相關加分作品或想法\n   3. 嚴謹性檢核：我們將優先篩選排版邏輯清晰、無錯別字且能精準回應加分項目的候選人\n\n\n第二階段：三日實戰任務\n・通過履歷篩選者，我們將寄發「實戰任務說明書」。\n・要求：候選人需在收到題目後 3 日（72 小時）內提交。\n・目標：評估候選人將模糊需求轉化為精確方案的實戰技能。\n\n第三階段：實體面試\n・時間：預計 1－1.5 小時。\n・地點：台北市中正區許昌街 24 號 5 樓。\n・內容：包含基礎提問（15min）、生涯提問與夢想卡實作（15min）、ＱＡ與公司現況說明（20min）。",
       "job_title_en": "Education Project Manager",
-      "summary_en": "This position involves managing educational camps and corporate partnerships from planning to on-site execution. It requires a mix of curriculum quality control, budget management, and the ability to use AI tools for workflow optimization.",
-      "summary_zh": "此職位負責管理教育營隊與企業合作專案，涵蓋從規劃到現場執行的全過程。需要兼顧課程品質控管、預算管理，並能運用 AI 工具優化工作流程。",
-      "classification": "Hybrid",
-      "rationale_en": "The role includes product-level decisions (curriculum design review) and project-level execution (logistics, budget, and event management).",
-      "rationale_zh": "職責包括產品層級的決策（課程設計審核）以及專案層級的執行（物流、預算與活動管理）。",
+      "summary_en": "Responsible for the end-to-end planning and execution of educational camps and corporate partnerships. The role emphasizes budget control, curriculum quality assurance, and on-site event management.",
+      "summary_zh": "負責教育營隊和企業合作專案的端到端規劃與執行。該職位強調預算控管、課程品質保證以及活動現場管理。",
+      "classification": "PjM",
+      "rationale_en": "The role is primarily focused on the operational delivery, scheduling, and resource management of specific educational events.",
+      "rationale_zh": "該職位主要專注於特定教育活動的營運交付、時程安排和資源管理。",
       "competencies": [
         {
-          "category": "Skills",
-          "name_en": "Budget & Resource Control",
-          "name_zh": "預算與資源控管",
+          "category": "Knowledge",
+          "name_en": "Budget and Resource Allocation",
+          "name_zh": "預算與資源配置",
           "evidence_type": "Explicit",
           "excerpt": "包含專案時程安排、預算控管、人力配置及進度追蹤"
         },
         {
-          "category": "Knowledge",
-          "name_en": "Curriculum Quality Management",
-          "name_zh": "課程品質管理",
-          "evidence_type": "Explicit",
-          "excerpt": "審核活動企劃、課程設計與現場執行流程"
-        },
-        {
           "category": "Skills",
-          "name_en": "AI Tool Proficiency",
-          "name_zh": "AI 工具應用能力",
+          "name_en": "AI Tool Integration for Efficiency",
+          "name_zh": "AI 工具整合應用",
           "evidence_type": "Explicit",
           "excerpt": "運用 Google Workspace 、AI 工具協作等方式，追蹤任務進度"
         },
         {
           "category": "Attitudes",
-          "name_en": "Problem-Solving Adaptability",
-          "name_zh": "問題解決與應變能力",
-          "evidence_type": "Explicit",
-          "excerpt": "積極主動，具備問題解決與應變能力"
+          "name_en": "Passion for Experiential Education",
+          "name_zh": "對體驗教育的熱忱",
+          "evidence_type": "Inferred",
+          "excerpt": "我們相信，教育不只是知識的傳遞，更是陪伴孩子透過真實體驗，認識自己的興趣"
         }
       ]
     },
@@ -1014,33 +1000,33 @@
       "salary_display": "Not provided",
       "posting_date": "20261109",
       "job_description_original": "The Project Manager oversees the planning, implementation, and tracking of a specific short-term project which has a",
-      "job_title_en": "Project Manager",
-      "summary_en": "A standard project management role focused on the core lifecycle of short-term initiatives. The primary focus is on planning, implementation, and tracking to ensure project goals are met.",
-      "summary_zh": "標準的專案管理職位，專注於短期專案的核心生命週期。主要重點在於規劃、執行與追蹤，以確保達成專案目標。",
+      "job_title_en": "Project Manager (PjM)",
+      "summary_en": "A standard project management role focused on the core pillars of planning, implementation, and tracking. It targets short-term projects requiring disciplined execution and monitoring.",
+      "summary_zh": "一個標準的專案管理職位，專注於規劃、執行和追蹤的核心支柱。目標是需要嚴謹執行和監控的短期專案。",
       "classification": "PjM",
-      "rationale_en": "The title and description explicitly focus on the execution and tracking of specific projects.",
-      "rationale_zh": "職稱與工作描述明確聚焦於特定專案的執行與追蹤。",
+      "rationale_en": "The title explicitly specifies PJM and the description focuses on the execution and tracking phases of the project lifecycle.",
+      "rationale_zh": "職稱明確標註為 PJM，且工作描述專注於專案生命週期的執行和追蹤階段。",
       "competencies": [
         {
-          "category": "Skills",
-          "name_en": "Project Planning",
-          "name_zh": "專案規劃",
+          "category": "Knowledge",
+          "name_en": "Project Management Lifecycle",
+          "name_zh": "專案管理生命週期",
           "evidence_type": "Explicit",
-          "excerpt": "oversees the planning, implementation"
+          "excerpt": "oversees the planning, implementation, and tracking"
         },
         {
           "category": "Skills",
-          "name_en": "Project Tracking",
-          "name_zh": "專案追蹤",
+          "name_en": "Progress Tracking",
+          "name_zh": "進度追蹤",
           "evidence_type": "Explicit",
           "excerpt": "tracking of a specific short-term project"
         },
         {
           "category": "Attitudes",
-          "name_en": "Goal Orientation",
-          "name_zh": "目標導向",
+          "name_en": "Accountability for Outcomes",
+          "name_zh": "對結果負責",
           "evidence_type": "Inferred",
-          "excerpt": "oversees the planning, implementation, and tracking"
+          "excerpt": "The Project Manager oversees the planning, implementation, and tracking"
         }
       ]
     },
@@ -1055,39 +1041,32 @@
       "posting_date": "20261110",
       "job_description_original": "1. 規劃專案時程與里程碑，訂定各階段完成條件。\n2. 每週追蹤進度，提早找出可能延誤的項目並提出調整方式。\n3. 與供應商確認規格、報價、樣品與交期，追蹤至交貨。\n4. 整理專案風險與待決事項，定期回報。\n5. 管理專案文件與版本紀錄。",
       "job_title_en": "Technical Project Manager",
-      "summary_en": "This role focuses on the technical execution of projects, specifically managing the lifecycle from scheduling to supplier coordination. It requires a proactive approach to identifying delays and managing technical documentation and version control.",
-      "summary_zh": "此職位專注於技術專案的執行，特別是管理從時程規劃到供應商協調的完整生命週期。需要主動識別延誤風險，並負責技術文件與版本紀錄的管理。",
+      "summary_en": "This role focuses on the technical execution and procurement phase of projects, requiring tight coordination with external suppliers. The primary objective is to ensure technical specifications are met while maintaining a strict delivery schedule through proactive risk tracking.",
+      "summary_zh": "此職位專注於專案的技術執行與採購階段，需要與外部供應商進行緊密協調。主要目標是確保技術規格符合要求，並透過主動的風險追蹤來維持嚴格的交貨時程。",
       "classification": "PjM",
-      "rationale_en": "The job description emphasizes schedule tracking, supplier delivery, and risk management, which are core functions of a Project Manager (PjM) rather than product strategy.",
-      "rationale_zh": "工作說明強調進度追蹤、供應商交期管理及風險控管，這些是專案經理 (PjM) 的核心職能，而非產品策略。",
+      "rationale_en": "The responsibilities are centered on schedule tracking, vendor management, and milestone delivery rather than product strategy or market fit.",
+      "rationale_zh": "職責集中在進度追蹤、供應商管理和里程碑交付，而非產品策略或市場契合度。",
       "competencies": [
         {
-          "category": "Knowledge",
-          "name_en": "Supplier Management",
+          "category": "Skills",
+          "name_en": "Vendor Management",
           "name_zh": "供應商管理",
           "evidence_type": "Explicit",
           "excerpt": "與供應商確認規格、報價、樣品與交期，追蹤至交貨。"
         },
         {
-          "category": "Skills",
-          "name_en": "Schedule Planning & Milestone Setting",
-          "name_zh": "時程規劃與里程碑設定",
+          "category": "Knowledge",
+          "name_en": "Project Scheduling",
+          "name_zh": "專案排程規劃",
           "evidence_type": "Explicit",
           "excerpt": "規劃專案時程與里程碑，訂定各階段完成條件。"
         },
         {
-          "category": "Skills",
-          "name_en": "Risk Mitigation",
-          "name_zh": "風險緩解",
-          "evidence_type": "Explicit",
-          "excerpt": "提早找出可能延誤的項目並提出調整方式。"
-        },
-        {
           "category": "Attitudes",
-          "name_en": "Meticulous Documentation",
-          "name_zh": "嚴謹的文件管理態度",
+          "name_en": "Proactive Risk Mitigation",
+          "name_zh": "主動風險緩解",
           "evidence_type": "Inferred",
-          "excerpt": "管理專案文件與版本紀錄。"
+          "excerpt": "提早找出可能延誤的項目並提出調整方式。"
         }
       ]
     },
@@ -1102,16 +1081,16 @@
       "posting_date": "20261118",
       "job_description_original": "1.制定專案時程、里程碑和工作計畫\n2.與客戶、主管或相關部門確認需求\n3.主持專案會議，追蹤工作進度。\n4.定期向主管或客戶報告專案狀況。\n5.制定因應計畫。\n6.確保成果符合需求及品質標準。\n7.控制專案預算。\n8.與客戶、主管及團隊保持良好溝通。\n",
       "job_title_en": "Project Manager",
-      "summary_en": "A comprehensive project management role responsible for the full project lifecycle, including requirement gathering, budget control, and quality assurance. The position acts as a central communication hub between clients, management, and internal teams.",
-      "summary_zh": "這是一個全面的專案管理職位，負責專案的全生命週期，包括需求收集、預算控制和品質保證。該職位是客戶、管理層和內部團隊之間的溝通核心。",
+      "summary_en": "A comprehensive project management role that balances budget, quality, and stakeholder expectations. It involves the full project lifecycle from requirement gathering to final delivery and reporting.",
+      "summary_zh": "這是一個全面的專案管理職位，需平衡預算、品質與利害關係人的期望。涵蓋從需求收集到最終交付與報告的完整專案生命週期。",
       "classification": "PjM",
-      "rationale_en": "The responsibilities cover the standard PMBOK project management areas such as budget, schedule, quality, and stakeholder communication.",
-      "rationale_zh": "職責涵蓋了標準 PMBOK 專案管理領域，如預算、時程、品質和利害關係人溝通。",
+      "rationale_en": "The job description covers the classic PjM iron triangle: scope (requirements), time (schedule), and cost (budget).",
+      "rationale_zh": "工作說明涵蓋了經典的專案管理鐵三角：範圍（需求）、時間（時程）和成本（預算）。",
       "competencies": [
         {
           "category": "Knowledge",
-          "name_en": "Project Budgeting",
-          "name_zh": "專案預算編列",
+          "name_en": "Budgetary Control",
+          "name_zh": "預算控制",
           "evidence_type": "Explicit",
           "excerpt": "控制專案預算。"
         },
@@ -1123,18 +1102,11 @@
           "excerpt": "與客戶、主管及團隊保持良好溝通。"
         },
         {
-          "category": "Skills",
-          "name_en": "Quality Control",
-          "name_zh": "品質控管",
+          "category": "Knowledge",
+          "name_en": "Quality Assurance Standards",
+          "name_zh": "品質保證標準",
           "evidence_type": "Explicit",
           "excerpt": "確保成果符合需求及品質標準。"
-        },
-        {
-          "category": "Attitudes",
-          "name_en": "Proactive Contingency Planning",
-          "name_zh": "主動應變規劃",
-          "evidence_type": "Inferred",
-          "excerpt": "制定因應計畫。"
         }
       ]
     },
@@ -1149,18 +1121,25 @@
       "posting_date": "20261104",
       "job_description_original": "、機電或弱電系統設計，並希望在國際化環境中發展職涯，歡迎加入我們，共同推動企業數位基礎建設的未來發展。\n\n工作內容:\n作為設計與營建產業中備受肯定的領導者，您將負責以下工作：\n\n- 專案管理（Project Management）\n確保專案在既定範",
       "job_title_en": "Data Center Design Project Manager",
-      "summary_en": "This specialized role involves managing the design and construction of data center infrastructure, focusing on mechanical and electrical systems. It requires leadership within an international environment to drive digital infrastructure development.",
-      "summary_zh": "此專業職位涉及管理資料中心基礎設施的設計與營建，專注於機電系統。需要在國際化環境中發揮領導力，推動數位基礎建設發展。",
+      "summary_en": "This specialized role manages the design and implementation of data center infrastructure, specifically focusing on electromechanical systems. It requires operating within an international environment to drive digital infrastructure development.",
+      "summary_zh": "此專業職位負責管理資料中心基礎設施的設計與實施，特別專注於機電系統。需要在國際化環境中運作，以推動數位基礎建設的發展。",
       "classification": "PjM",
-      "rationale_en": "The role is focused on the execution and delivery of specific engineering design projects within a defined scope and industry.",
-      "rationale_zh": "該職位專注於在特定範圍和行業內執行及交付特定的工程設計專案。",
+      "rationale_en": "The focus is on managing the design and construction phase of a specific infrastructure project within a defined scope.",
+      "rationale_zh": "重點在於在定義的範圍內管理特定基礎設施專案的設計與施工階段。",
       "competencies": [
         {
           "category": "Knowledge",
-          "name_en": "MEP System Design",
-          "name_zh": "機電弱電系統設計",
+          "name_en": "Electromechanical System Design",
+          "name_zh": "機電系統設計",
           "evidence_type": "Explicit",
           "excerpt": "機電或弱電系統設計"
+        },
+        {
+          "category": "Attitudes",
+          "name_en": "Global Professionalism",
+          "name_zh": "國際化專業態度",
+          "evidence_type": "Inferred",
+          "excerpt": "希望在國際化環境中發展職涯"
         },
         {
           "category": "Skills",
@@ -1168,20 +1147,6 @@
           "name_zh": "範疇管理",
           "evidence_type": "Explicit",
           "excerpt": "確保專案在既定範"
-        },
-        {
-          "category": "Skills",
-          "name_en": "Cross-Cultural Collaboration",
-          "name_zh": "跨文化協作",
-          "evidence_type": "Inferred",
-          "excerpt": "在國際化環境中發展職涯"
-        },
-        {
-          "category": "Attitudes",
-          "name_en": "Industry Leadership",
-          "name_zh": "產業領導力",
-          "evidence_type": "Explicit",
-          "excerpt": "作為設計與營建產業中備受肯定的領導者"
         }
       ]
     },
@@ -1196,39 +1161,32 @@
       "posting_date": "20261115",
       "job_description_original": "1.主動對接客戶，會報專案進展。\n2.負責現場管理供應商，包括安裝進度、安裝品質、安全管理。\n3.負責現場專案管理，整理專案日報，整理實施過程中的文檔。\n4.保障現場的安裝進度，確保專案可以如期上線。\n5.負責現場的物料管理，到貨簽收等。\n6.跨部門溝通與協調。\n7.有相關整合專案（多項設備）管理經驗。",
       "job_title_en": "Onsite Project Manager",
-      "summary_en": "This position requires long-term onsite presence to manage suppliers, installation quality, and safety protocols for complex integration projects. It involves heavy operational management, including material logistics and daily progress reporting.",
-      "summary_zh": "此職位需要長期駐廠，負責管理供應商、安裝品質以及複雜整合專案的安全規範。涉及大量的營運管理，包括物料物流和每日進度報告。",
+      "summary_en": "An operationally intensive role requiring onsite presence for vendor supervision and installation quality control. It involves heavy logistics management and daily reporting to ensure equipment goes live on schedule.",
+      "summary_zh": "這是一個操作密集型的職位，需要駐廠以監督供應商並控制安裝品質。涉及大量的物流管理和日報撰寫，以確保設備如期上線。",
       "classification": "PjM",
-      "rationale_en": "The focus is entirely on onsite execution, installation progress, and material management, which are tactical project management tasks.",
-      "rationale_zh": "重點完全在於現場執行、安裝進度和物料管理，這些屬於戰術性的專案管理任務。",
+      "rationale_en": "The role is strictly focused on onsite execution, installation progress, and material management rather than product definition.",
+      "rationale_zh": "該職位嚴格專注於現場執行、安裝進度和物料管理，而非產品定義。",
       "competencies": [
         {
-          "category": "Knowledge",
-          "name_en": "Onsite Safety & Quality Standards",
-          "name_zh": "現場安全與品質標準",
+          "category": "Skills",
+          "name_en": "Onsite Vendor Supervision",
+          "name_zh": "現場供應商監督",
           "evidence_type": "Explicit",
           "excerpt": "負責現場管理供應商，包括安裝進度、安裝品質、安全管理。"
         },
         {
-          "category": "Skills",
-          "name_en": "Logistics & Material Control",
-          "name_zh": "物流與物料管控",
+          "category": "Knowledge",
+          "name_en": "Logistics & Material Management",
+          "name_zh": "物流與物料管理",
           "evidence_type": "Explicit",
           "excerpt": "負責現場的物料管理，到貨簽收等。"
         },
         {
           "category": "Skills",
-          "name_en": "System Integration Management",
-          "name_zh": "系統整合管理",
+          "name_en": "Cross-functional Integration",
+          "name_zh": "跨職能整合",
           "evidence_type": "Explicit",
           "excerpt": "有相關整合專案（多項設備）管理經驗。"
-        },
-        {
-          "category": "Attitudes",
-          "name_en": "Operational Accountability",
-          "name_zh": "營運責任感",
-          "evidence_type": "Inferred",
-          "excerpt": "保障現場的安裝進度，確保專案可以如期上線。"
         }
       ]
     },
@@ -1242,40 +1200,33 @@
       "salary_display": "Not provided",
       "posting_date": "20261115",
       "job_description_original": "專案經理 (Project Manager)\n你的角色：\n你是團隊與客戶間的橋梁，是確保專案準時完成、品質過關的 任務導航官。\n\n你將負責：\n協調內外部資源，排定專案時程與進度追蹤\n與客戶、技術顧問緊密合作，保持高效溝通\n文件規劃、驗收報告準備、",
-      "job_title_en": "Project Manager",
-      "summary_en": "Acting as a bridge between the team and clients, this role ensures project punctuality and quality through resource coordination and technical collaboration. Key tasks include schedule tracking and the preparation of formal acceptance documentation.",
-      "summary_zh": "作為團隊與客戶之間的橋樑，此職位透過資源協調和技術協作確保專案的準時性與品質。關鍵任務包括時程追蹤及正式驗收文件的準備。",
+      "job_title_en": "Project Manager (Task Navigator)",
+      "summary_en": "Acts as the primary bridge between technical teams and clients to ensure project delivery and quality. The role emphasizes resource coordination and the preparation of formal acceptance documentation.",
+      "summary_zh": "擔任技術團隊與客戶之間的主要橋樑，以確保專案交付與品質。該職位強調資源協調以及正式驗收文件的準備。",
       "classification": "PjM",
-      "rationale_en": "The role is described as a 'Mission Navigator' focused on delivery, coordination, and documentation rather than product discovery or strategy.",
-      "rationale_zh": "該職位被描述為「任務導航官」，專注於交付、協調和文件記錄，而非產品探索或策略。",
+      "rationale_en": "The description defines the role as a 'Task Navigator' focused on schedule, resources, and documentation.",
+      "rationale_zh": "工作說明將該職位定義為「任務導航官」，專注於時程、資源和文件記錄。",
       "competencies": [
         {
-          "category": "Knowledge",
-          "name_en": "Project Documentation & Acceptance",
-          "name_zh": "專案文件與驗收流程",
-          "evidence_type": "Explicit",
-          "excerpt": "文件規劃、驗收報告準備"
-        },
-        {
           "category": "Skills",
-          "name_en": "Internal & External Resource Coordination",
-          "name_zh": "內外部資源協調",
+          "name_en": "Resource Coordination",
+          "name_zh": "資源協調",
           "evidence_type": "Explicit",
           "excerpt": "協調內外部資源，排定專案時程與進度追蹤"
         },
         {
-          "category": "Skills",
-          "name_en": "Technical Stakeholder Management",
-          "name_zh": "技術利害關係人管理",
+          "category": "Knowledge",
+          "name_en": "Technical Documentation",
+          "name_zh": "技術文件撰寫",
           "evidence_type": "Explicit",
-          "excerpt": "與客戶、技術顧問緊密合作，保持高效溝通"
+          "excerpt": "文件規劃、驗收報告準備"
         },
         {
           "category": "Attitudes",
-          "name_en": "Reliability & Quality Focus",
-          "name_zh": "可靠性與品質導向",
+          "name_en": "Collaborative Bridge-building",
+          "name_zh": "協作橋樑建立",
           "evidence_type": "Inferred",
-          "excerpt": "確保專案準時完成、品質過關的 任務導航官。"
+          "excerpt": "你是團隊與客戶間的橋梁"
         }
       ]
     },
@@ -1290,16 +1241,16 @@
       "posting_date": "20261119",
       "job_description_original": "✅About the job\nWe are seeking a Senior Project Manager to drive hardware and system-level projects for our LPU-based PCIe",
       "job_title_en": "Senior Project Manager (Hardware/Systems)",
-      "summary_en": "This role focuses on driving complex hardware and system-level projects specifically for LPU-based PCIe technologies. It requires a senior professional to oversee technical execution and ensure hardware deliverables meet specifications.",
-      "summary_zh": "此職位專注於推動基於 LPU 的 PCIe 硬體與系統級專案。需要資深專業人士來監督技術執行，並確保硬體交付物符合規格要求。",
+      "summary_en": "This role focuses on leading high-stakes hardware and system-level projects specifically for LPU-based PCIe technologies. It requires a senior-level ability to drive technical execution and manage the complexities of hardware development cycles.",
+      "summary_zh": "此職位專注於領導 LPU PCIe 相關的硬體與系統級專案。需要具備資深能力來推動技術執行，並管理硬體開發週期中的複雜性。",
       "classification": "PjM",
-      "rationale_en": "The role is centered on 'driving projects' and managing hardware-level execution rather than product lifecycle strategy.",
-      "rationale_zh": "該職位核心在於「推動專案」與管理硬體層級的執行，而非產品生命週期策略。",
+      "rationale_en": "The role is explicitly defined by driving specific technical projects and hardware systems to completion.",
+      "rationale_zh": "該職位明確定義為推動特定技術專案與硬體系統的完成。",
       "competencies": [
         {
           "category": "Knowledge",
-          "name_en": "Hardware System Integration",
-          "name_zh": "硬體系統整合",
+          "name_en": "Hardware System Architecture",
+          "name_zh": "硬體系統架構",
           "evidence_type": "Explicit",
           "excerpt": "drive hardware and system-level projects"
         },
@@ -1330,12 +1281,19 @@
       "posting_date": "20261006",
       "job_description_original": "【為什麼開這個職缺】\n達特艾立的服務正從「單點」升級為「整合」── 過去我們可能只為合作醫師寫一篇 SEO 長文、投放一檔廣告、舉辦一場講座；現在我們正在把這些動作整合為 12-24 個月的「醫師個人品牌養成計畫」、「診所從 0 到 1 開幕與上軌道專案」、以及「醫療體系品牌轉型」這類橫跨多產品線的長期合作。這樣的整合性服務需要一位專業的專案經理，把品牌策略、內容生產（SEO／GEO／AIO）、廣告投放、診所營運顧問、教育訓練、業務開發 ── 公司目前的五條產品線 ── 整合為一致的客戶體驗，並在客戶與內部之間建立信任與節奏。\n未來 3 年，達特艾立的目標是從目前 40+ 合作醫師、20+ 診所醫院，擴展至 100+ 醫師、50+ 診所，並升級三條旗艦產品線：（1）醫師個人品牌成長加速器、（2）診所開業 0→1 全包服務、（3）醫療體系品牌轉型顧問。本職位將直接向總經理彙報，是公司在規模化過程中「執行品質不掉、客戶體驗不漏接」的核心關鍵角色。\n\n【工作內容】\n1. 整合性客戶專案規劃｜為合作醫師、診所、醫療體系制定 12-24 個月整合性專案路徑圖，串接品牌策略、內容生產（SEO／GEO／AIO）、廣告投放、診所營運、教育訓練、業務開發，確保每個動作都對齊客戶的長期商業目標。\n\n2.跨產品線資源協調｜在公司五條產品線之間調度資源：醫療品牌顧問、診所行銷（內容＋廣告）、診所營運顧問、教育訓練（醫師職涯成長學院）、醫師品牌經紀；確保每個專案準時、達標、不超預算。\n\n3.客戶端專案對口｜每月與合作醫師、診所院長、醫療體系主管線上聚焦，必要時進行線上會議，理解需求變化、把策略翻譯為可執行計畫、即時處理變動與衝突。\n\n4.三角接力 SOP 主導與優化｜主導「業務 → PM → 執行單位」的接力流程，確保需求不遺失、品質不打折、進度不延誤；持續維護內部 Brain Wiki 中的 PM SOP 模組。\n\n5.預算、品質、風險管控｜管理每個專案的預算、人力配置、品質檢核、風險識別與緩解措施；建立每個專案的「健康儀表板」，異常時即時升級至營運長。\n\n6.月報、季報與客戶會議｜主導客戶月報、季度策略檢討會議、年度回顧；整合品牌、內容、廣告、訓練的成效數據，提出策略級洞察與下季度調整建議。\n\n7.新客戶 onboarding｜與業務團隊協作設計 30 / 60 / 90 天的新客戶 onboarding 流程；確保每位新醫師、新診所在前 3 個月就能感受到達特艾立的價值與專業節奏。\n\n8.既有客戶續約與升級｜在合約到期前 90 天主動啟動續約評估，並提出下一階段的服務升級提案；與業務團隊協作把客戶從「單點服務」升級為「整合性長期合作」。\n\n9.案件知識庫建構｜把每個專案的學習轉化為公司資產：客戶類型 SOP、專案模板、案例研究、訓練教材；讓新進 PM 與專員可以站在公司既有的肩膀上加速上手。\n\n10.帶領 PM 專員（隨公司擴展）｜在公司擴展時帶領 1-2 名專案管理助理 ／ PM 專員 + 外部協力夥伴；制定 OKR、雙週 1on1、季度績效檢核、人才培育。\n\n11.跨部門深度協作｜與內容部（SEO／GEO／AIO）、品牌部、廣告部、訓練部、業務部、財務部緊密協作；在跨部門衝突時擔任協調者，並把每次協作經驗回饋為流程優化。\n\n12.產業洞察與服務創新｜每季提出 1-2 項可規模化的服務升級或流程創新（例如新型態的整合服務組合、新工具導入、新型態客戶體驗）；協助公司持續升級競爭力。",
       "job_title_en": "Integrated Project Manager (Medical Branding)",
-      "summary_en": "This position manages long-term (12-24 months) integrated medical branding projects, coordinating across five product lines from SEO to clinic operations. It serves as the critical link between business development and execution to ensure client experience and project quality.",
-      "summary_zh": "此職位管理為期 12-24 個月的整合性醫療品牌專案，協調從 SEO 到診所營運的五條產品線。它是業務開發與執行單位之間的關鍵橋樑，確保客戶體驗與專案品質。",
+      "summary_en": "This position manages long-term, multi-channel branding projects for medical professionals, integrating SEO, advertising, and clinic operations. It is a critical role for scaling the company's service delivery while maintaining high-quality client experiences.",
+      "summary_zh": "此職位負責管理醫療專業人員的長期、多通路品牌專案，整合 SEO、廣告和診所營運。這是公司在擴大規模時維持高品質客戶體驗的關鍵角色。",
       "classification": "PjM",
-      "rationale_en": "The focus is on resource coordination, timeline management, and SOP optimization across multiple service lines for specific client projects.",
-      "rationale_zh": "重點在於針對特定客戶專案進行跨服務線的資源協調、時程管理及 SOP 優化。",
+      "rationale_en": "The focus is on coordinating multiple product lines, managing resources, and executing 12-24 month project roadmaps for clients.",
+      "rationale_zh": "重點在於協調多條產品線、管理資源，並為客戶執行為期 12-24 個月的專案路徑圖。",
       "competencies": [
+        {
+          "category": "Skills",
+          "name_en": "Integrated Project Roadmap Planning",
+          "name_zh": "整合性專案路徑規劃",
+          "evidence_type": "Explicit",
+          "excerpt": "制定 12-24 個月整合性專案路徑圖"
+        },
         {
           "category": "Skills",
           "name_en": "Cross-functional Resource Coordination",
@@ -1344,23 +1302,16 @@
           "excerpt": "在公司五條產品線之間調度資源"
         },
         {
-          "category": "Skills",
-          "name_en": "Project Roadmap Planning",
-          "name_zh": "專案路徑圖規劃",
-          "evidence_type": "Explicit",
-          "excerpt": "制定 12-24 個月整合性專案路徑圖"
+          "category": "Attitudes",
+          "name_en": "Client-Centric Accountability",
+          "name_zh": "以客戶為中心的責任感",
+          "evidence_type": "Inferred",
+          "excerpt": "確保每位新醫師、新診所在前 3 個月就能感受到達特艾立的價值與專業節奏"
         },
         {
           "category": "Knowledge",
-          "name_en": "Medical Brand Strategy",
-          "name_zh": "醫療品牌策略",
-          "evidence_type": "Inferred",
-          "excerpt": "醫師個人品牌養成計畫"
-        },
-        {
-          "category": "Attitudes",
-          "name_en": "Quality and Risk Ownership",
-          "name_zh": "品質與風險責任感",
+          "name_en": "Project Risk and Quality Control",
+          "name_zh": "專案風險與品質管控",
           "evidence_type": "Explicit",
           "excerpt": "管理每個專案的預算、人力配置、品質檢核、風險識別與緩解措施"
         },
@@ -1369,7 +1320,7 @@
           "name_en": "SOP Optimization",
           "name_zh": "標準作業程序優化",
           "evidence_type": "Explicit",
-          "excerpt": "主導「業務 → PM → 執行單位」的接力流程"
+          "excerpt": "主導「業務 → PM → 執行單位」的接力流程...持續維護內部 Brain Wiki 中的 PM SOP 模組"
         }
       ]
     },
@@ -1384,18 +1335,18 @@
       "posting_date": "20261118",
       "job_description_original": "台南、高雄、新加坡及越南。\n\n在現在這個數位轉型的大時代中，為了提供更專業的服務及產品，我們需要優秀的夥伴加入。\n\n【PMO專案經理的夥伴工作內容會包含什麼？】\n\n協助 PMO 主管進行專案組合（Project Portfolio）的監控、數據整合",
       "job_title_en": "PMO Project Manager",
-      "summary_en": "This role supports the PMO lead in monitoring project portfolios and integrating data to drive digital transformation. It involves high-level oversight of multiple projects to ensure alignment with organizational goals.",
-      "summary_zh": "此職位協助 PMO 主管監控專案組合並整合數據，以推動數位轉型。涉及對多個專案的高層級監督，以確保與組織目標一致。",
+      "summary_en": "This role supports the PMO lead in monitoring the organization's project portfolio and integrating performance data across international branches. It emphasizes governance and data-driven oversight of multiple ongoing projects.",
+      "summary_zh": "此職位協助 PMO 主管監控組織的專案組合，並整合跨國分支機構的績效數據。強調對多個進行中專案的治理與數據驅動監督。",
       "classification": "PjM",
-      "rationale_en": "The role specifically mentions PMO (Project Management Office) duties such as portfolio monitoring and data integration.",
-      "rationale_zh": "該職位明確提到 PMO（專案管理辦公室）職責，如專案組合監控與數據整合。",
+      "rationale_en": "The role is centered on Project Management Office (PMO) functions, specifically portfolio monitoring and data integration.",
+      "rationale_zh": "該職位以專案管理辦公室 (PMO) 功能為中心，特別是專案組合監控與數據整合。",
       "competencies": [
         {
           "category": "Knowledge",
-          "name_en": "Project Portfolio Management (PPM)",
+          "name_en": "Project Portfolio Management",
           "name_zh": "專案組合管理",
           "evidence_type": "Explicit",
-          "excerpt": "進行專案組合（Project Portfolio）的監控"
+          "excerpt": "協助 PMO 主管進行專案組合（Project Portfolio）的監控"
         },
         {
           "category": "Skills",
@@ -1405,11 +1356,11 @@
           "excerpt": "數據整合"
         },
         {
-          "category": "Knowledge",
-          "name_en": "Digital Transformation Frameworks",
-          "name_zh": "數位轉型框架",
+          "category": "Attitudes",
+          "name_en": "Professional Service Mindset",
+          "name_zh": "專業服務心態",
           "evidence_type": "Inferred",
-          "excerpt": "在現在這個數位轉型的大時代中"
+          "excerpt": "為了提供更專業的服務及產品，我們需要優秀的夥伴加入"
         }
       ]
     },
@@ -1423,17 +1374,17 @@
       "salary_display": "Not provided",
       "posting_date": "20261008",
       "job_description_original": "身為 專案經理（Project Manager），您將是團隊推進專案的關鍵角色。\n從需求釐清到產品上線，您需要兼顧時程、品質與團隊協作，讓每一個創意都能成為可被市場驗證的成功案例。\n\n[ What You’ll Do ]\n- 主導需求訪談與對焦，",
-      "job_title_en": "Project Manager (Digital Media/Information)",
-      "summary_en": "As a key driver for project advancement, this role manages the lifecycle from requirement clarification to product launch. The focus is on balancing schedule, quality, and team collaboration for market-validated success.",
-      "summary_zh": "作為專案推進的關鍵角色，此職位管理從需求釐清到產品上線的生命週期。重點在於平衡時程、品質與團隊協作，以實現經市場驗證的成功案例。",
+      "job_title_en": "Project Manager",
+      "summary_en": "A key role responsible for driving projects from requirement clarification to product launch. It balances schedule, quality, and team collaboration to ensure creative ideas achieve market validation.",
+      "summary_zh": "負責推動專案從需求釐清到產品上線的關鍵角色。平衡時程、品質與團隊協作，確保創意構思能獲得市場驗證。",
       "classification": "PjM",
-      "rationale_en": "The description emphasizes the execution phase, including requirement interviews, schedule control, and quality management.",
-      "rationale_zh": "說明強調執行階段，包括需求訪談、時程控制與品質管理。",
+      "rationale_en": "The description focuses on the execution lifecycle, schedule management, and the delivery of projects.",
+      "rationale_zh": "描述重點在於執行生命週期、進度管理以及專案的交付。",
       "competencies": [
         {
           "category": "Skills",
           "name_en": "Requirement Elicitation",
-          "name_zh": "需求釐清與訪談",
+          "name_zh": "需求訪談與釐清",
           "evidence_type": "Explicit",
           "excerpt": "主導需求訪談與對焦"
         },
@@ -1446,8 +1397,8 @@
         },
         {
           "category": "Attitudes",
-          "name_en": "Market-Oriented Mindset",
-          "name_zh": "市場導向思維",
+          "name_en": "Market-Driven Validation Mindset",
+          "name_zh": "市場驅動的驗證思維",
           "evidence_type": "Inferred",
           "excerpt": "讓每一個創意都能成為可被市場驗證的成功案例"
         }
@@ -1464,39 +1415,32 @@
       "posting_date": "20261117",
       "job_description_original": "這個職位就是產品行銷企劃 PM ，至於是經理還是專員，就看你能扛多少，能力夠強，成為總監也沒問題。\n\n你會負責樂利豐自有及代理時尚服飾品牌的產品與行銷企劃，從品牌經營的角度，思考每個品牌如何定位、包裝與宣傳。\n\n【工作內容】\n1. 品牌定位與行銷",
       "job_title_en": "Product Marketing Manager (Fashion)",
-      "summary_en": "This role is responsible for the product and marketing planning of fashion brands, focusing on brand positioning and promotion. It requires a strategic mindset to package and market apparel products effectively.",
-      "summary_zh": "此職位負責潮流服飾品牌的產品與行銷企劃，專注於品牌定位與宣傳。需要具備策略性思維，以有效地包裝和行銷服裝產品。",
+      "summary_en": "This role involves strategic planning for fashion brands, focusing on brand positioning, packaging, and promotion. It requires a holistic view of brand management to define how products are presented to the market.",
+      "summary_zh": "此職位涉及潮流服飾品牌的策略規劃，專注於品牌定位、包裝與宣傳。需要具備品牌管理的全局觀，以定義產品如何呈現給市場。",
       "classification": "PM",
-      "rationale_en": "Despite the 'PM' title, the JD focuses on brand positioning, marketing planning, and product packaging, which are core Product Management/Marketing functions.",
-      "rationale_zh": "儘管職稱為 PM，但工作說明書專注於品牌定位、行銷企劃和產品包裝，這是產品管理/行銷的核心職能。",
+      "rationale_en": "The job description emphasizes brand positioning, marketing planning, and product strategy rather than project execution.",
+      "rationale_zh": "職位描述強調品牌定位、行銷企劃與產品策略，而非專案執行。",
       "competencies": [
         {
           "category": "Knowledge",
-          "name_en": "Brand Positioning",
-          "name_zh": "品牌定位",
+          "name_en": "Brand Positioning Strategy",
+          "name_zh": "品牌定位策略",
           "evidence_type": "Explicit",
           "excerpt": "思考每個品牌如何定位、包裝與宣傳"
         },
         {
           "category": "Skills",
-          "name_en": "Marketing Campaign Planning",
-          "name_zh": "行銷活動企劃",
+          "name_en": "Product Marketing Planning",
+          "name_zh": "產品行銷企劃",
           "evidence_type": "Explicit",
           "excerpt": "負責樂利豐自有及代理時尚服飾品牌的產品與行銷企劃"
         },
         {
-          "category": "Knowledge",
-          "name_en": "Fashion Industry Trends",
-          "name_zh": "潮流服飾產業趨勢",
-          "evidence_type": "Inferred",
-          "excerpt": "潮流服飾"
-        },
-        {
           "category": "Attitudes",
           "name_en": "Ownership and Ambition",
-          "name_zh": "責任感與進取心",
-          "evidence_type": "Explicit",
-          "excerpt": "就看你能扛多少，能力夠強，成為總監也沒問題"
+          "name_zh": "主人翁意識與抱負",
+          "evidence_type": "Inferred",
+          "excerpt": "至於是經理還是專員，就看你能扛多少，能力夠強，成為總監也沒問題"
         }
       ]
     },
@@ -1511,39 +1455,39 @@
       "posting_date": "20261120",
       "job_description_original": "存儲系統/人工智慧/雲端解決方案之產品規劃、規格制定\n巿場需求競爭分析、技術架構研究\n提供產品解決方案、技術支持\n\nProduct software planning, specification definition, technical architecture analysis, and competitive market analysis for AI and Cloud solutions.\nProvide product solutions and technical support to sales, including pre-sales consultation, customer presentations, and solution design.\nDevelop and deliver product training, documentation, and enablement materials for internal teams and customers.",
       "job_title_en": "Product Planning Manager (AI & Cloud)",
-      "summary_en": "This role focuses on the strategic planning and technical specification of AI and Cloud storage solutions. It requires a blend of market analysis, technical architecture research, and pre-sales support to drive product success.",
-      "summary_zh": "此職位專注於 AI 與雲端儲存解決方案的策略規劃與技術規格制定。需要結合市場分析、技術架構研究以及售前支援，以推動產品的市場成功。",
+      "summary_en": "This role focuses on the strategic planning and technical specification of AI and Cloud storage solutions. It requires a blend of market analysis and technical pre-sales support to drive product adoption.",
+      "summary_zh": "此職位專注於 AI 與雲端存儲解決方案的策略規劃與技術規格制定。需要結合市場分析與技術售前支持，以推動產品的市場採用。",
       "classification": "PM",
-      "rationale_en": "The job description emphasizes product planning, specification definition, and market analysis, which are core functions of a Product Manager.",
-      "rationale_zh": "職位描述強調產品規劃、規格制定和市場分析，這些都是產品經理的核心職能。",
+      "rationale_en": "The core responsibilities involve product definition, market analysis, and technical architecture planning, which are central to Product Management.",
+      "rationale_zh": "核心職責涉及產品定義、市場分析和技術架構規劃，這些都是產品管理的中心工作。",
       "competencies": [
         {
           "category": "Knowledge",
           "name_en": "AI & Cloud Infrastructure",
-          "name_zh": "AI 與雲端基礎設施",
+          "name_zh": "AI 與雲端基礎架構",
           "evidence_type": "Explicit",
-          "excerpt": "存儲系統/人工智慧/雲端解決方案之產品規劃"
+          "excerpt": "存儲系統/人工智慧/雲端解決方案"
         },
         {
           "category": "Skills",
-          "name_en": "Technical Architecture Analysis",
-          "name_zh": "技術架構分析",
-          "evidence_type": "Explicit",
-          "excerpt": "technical architecture analysis"
-        },
-        {
-          "category": "Skills",
-          "name_en": "Competitive Market Analysis",
-          "name_zh": "競爭市場分析",
+          "name_en": "Market Competitive Analysis",
+          "name_zh": "市場競爭分析",
           "evidence_type": "Explicit",
           "excerpt": "巿場需求競爭分析"
         },
         {
+          "category": "Skills",
+          "name_en": "Technical Pre-sales Support",
+          "name_zh": "技術售前支持",
+          "evidence_type": "Explicit",
+          "excerpt": "提供產品解決方案、技術支持"
+        },
+        {
           "category": "Attitudes",
-          "name_en": "Solution-Oriented Mindset",
-          "name_zh": "解決方案導向思維",
+          "name_en": "Strategic Planning Mindset",
+          "name_zh": "策略規劃思維",
           "evidence_type": "Inferred",
-          "excerpt": "Provide product solutions and technical support to sales"
+          "excerpt": "產品規劃、規格制定"
         }
       ]
     },
@@ -1558,11 +1502,11 @@
       "posting_date": "20261123",
       "job_description_original": "- 產品規格書撰寫\n- 撰寫產品使用手冊\n- 產品 SOP 製定\n- 產品功能簡易測試\n\n本職位將為公司產品線的發展提供重要支持，具有良好的發展前景。\n歡迎有志之士加入我們，共同發展！",
       "job_title_en": "Assistant Product Manager",
-      "summary_en": "This is an entry-level position focused on the documentation and operational support of the product lifecycle. Key tasks include writing specifications, manuals, and performing basic functional testing.",
-      "summary_zh": "這是一個初階職位，專注於產品生命週期的文件編寫與營運支援。主要任務包括撰寫規格書、使用手冊以及進行基礎功能測試。",
+      "summary_en": "An entry-level role focused on the documentation and operational support of the product lifecycle. Responsibilities include writing manuals, SOPs, and performing basic functional testing.",
+      "summary_zh": "這是一個入門級職位，專注於產品生命週期的文檔編寫和營運支持。職責包括編寫手冊、標準作業程序（SOP）以及執行基礎功能測試。",
       "classification": "PM",
-      "rationale_en": "The responsibilities involve product documentation and specification writing, which are foundational tasks for a Product Manager role.",
-      "rationale_zh": "職責涉及產品文件編寫與規格制定，這些是產品經理角色的基礎任務。",
+      "rationale_en": "The tasks are foundational product management activities such as specification writing and quality assurance support.",
+      "rationale_zh": "工作任務屬於基礎產品管理活動，如規格書撰寫和品質保證支持。",
       "competencies": [
         {
           "category": "Skills",
@@ -1573,8 +1517,8 @@
         },
         {
           "category": "Knowledge",
-          "name_en": "SOP Development",
-          "name_zh": "標準作業程序制定",
+          "name_en": "Standard Operating Procedures",
+          "name_zh": "標準作業程序",
           "evidence_type": "Explicit",
           "excerpt": "產品 SOP 製定"
         },
@@ -1584,13 +1528,6 @@
           "name_zh": "功能測試",
           "evidence_type": "Explicit",
           "excerpt": "產品功能簡易測試"
-        },
-        {
-          "category": "Attitudes",
-          "name_en": "Detail-Oriented",
-          "name_zh": "細節導向",
-          "evidence_type": "Inferred",
-          "excerpt": "撰寫產品使用手冊"
         }
       ]
     },
@@ -1605,11 +1542,11 @@
       "posting_date": "20261111",
       "job_description_original": "1. 設備產品代理作業\n2. 設備投標規範定義\n3. 代理設備測試\n4. 展場規劃\n5. 客戶諮詢\n6. 主管其他交辦事項",
       "job_title_en": "Product Manager (Equipment Agency)",
-      "summary_en": "This role involves managing agency equipment, from defining bidding specifications to conducting product tests. It also includes marketing and customer-facing activities such as exhibition planning and consultation.",
-      "summary_zh": "此職位涉及代理設備的管理，從定義投標規範到進行產品測試。此外還包括展覽規劃與客戶諮詢等行銷與面對客戶的活動。",
-      "classification": "PM",
-      "rationale_en": "The role covers the full scope of managing a specific product line (agency equipment), including technical specs and market promotion.",
-      "rationale_zh": "該職位涵蓋了管理特定產品線（代理設備）的全方位職責，包括技術規格和市場推廣。",
+      "summary_en": "This position manages agency equipment products, focusing on bidding specifications and technical testing. It also involves marketing activities like exhibition planning and direct customer consultation.",
+      "summary_zh": "此職位管理代理設備產品，重點在於投標規範和技術測試。同時涉及展場規劃和直接客戶諮詢等行銷活動。",
+      "classification": "Hybrid",
+      "rationale_en": "The role mixes product-specific technical tasks with project-based bidding and marketing event management.",
+      "rationale_zh": "該職位結合了產品特定的技術任務與專案導向的投標及行銷活動管理。",
       "competencies": [
         {
           "category": "Knowledge",
@@ -1620,24 +1557,17 @@
         },
         {
           "category": "Skills",
-          "name_en": "Exhibition & Event Planning",
-          "name_zh": "展場與活動規劃",
+          "name_en": "Exhibition Planning",
+          "name_zh": "展場規劃",
           "evidence_type": "Explicit",
           "excerpt": "展場規劃"
         },
         {
           "category": "Skills",
-          "name_en": "Equipment Testing",
-          "name_zh": "設備測試",
+          "name_en": "Agency Operations",
+          "name_zh": "代理作業",
           "evidence_type": "Explicit",
-          "excerpt": "代理設備測試"
-        },
-        {
-          "category": "Attitudes",
-          "name_en": "Service Mindset",
-          "name_zh": "服務思維",
-          "evidence_type": "Inferred",
-          "excerpt": "客戶諮詢"
+          "excerpt": "設備產品代理作業"
         }
       ]
     },
@@ -1652,25 +1582,18 @@
       "posting_date": "20261120",
       "job_description_original": "1.作為客戶端主要窗口，負責日常溝通與關係維護。\n2.負責專案時程規劃與進度控管，確保產品如期交付。\n3.跨部門協調（工程、製造、生管、採購...），推動專案執行。",
       "job_title_en": "Project Manager",
-      "summary_en": "This position acts as the primary interface for clients, focusing on project scheduling and cross-departmental coordination. The goal is to ensure timely delivery through effective communication with engineering, manufacturing, and procurement.",
-      "summary_zh": "此職位擔任客戶的主要窗口，專注於專案時程規劃與跨部門協調。目標是透過與工程、製造和採購部門的有效溝通，確保產品如期交付。",
+      "summary_en": "Despite the 'Product Manager' title, the description emphasizes project execution, schedule control, and cross-departmental coordination. The primary goal is ensuring timely delivery through effective communication with clients and internal teams.",
+      "summary_zh": "儘管職稱為「產品經理」，但工作描述強調專案執行、進度控管和跨部門協調。主要目標是透過與客戶和內部團隊的有效溝通，確保如期交付。",
       "classification": "PjM",
-      "rationale_en": "The core responsibilities are schedule control, client communication, and internal coordination, which are characteristic of a Project Manager.",
-      "rationale_zh": "核心職責為時程控管、客戶溝通與內部協調，這是專案經理的典型特徵。",
+      "rationale_en": "The job description focuses entirely on project lifecycle management, scheduling, and stakeholder coordination rather than product strategy.",
+      "rationale_zh": "工作描述完全集中在專案生命週期管理、時程規劃和利害關係人協調，而非產品策略。",
       "competencies": [
         {
           "category": "Skills",
-          "name_en": "Project Scheduling & Control",
-          "name_zh": "專案時程規劃與控管",
+          "name_en": "Schedule Management",
+          "name_zh": "時程管理",
           "evidence_type": "Explicit",
           "excerpt": "負責專案時程規劃與進度控管"
-        },
-        {
-          "category": "Skills",
-          "name_en": "Stakeholder Management",
-          "name_zh": "利害關係人管理",
-          "evidence_type": "Explicit",
-          "excerpt": "作為客戶端主要窗口，負責日常溝通與關係維護"
         },
         {
           "category": "Skills",
@@ -1681,10 +1604,10 @@
         },
         {
           "category": "Attitudes",
-          "name_en": "Reliability",
-          "name_zh": "可靠性",
-          "evidence_type": "Inferred",
-          "excerpt": "確保產品如期交付"
+          "name_en": "Client-Centric Communication",
+          "name_zh": "以客戶為中心的溝通",
+          "evidence_type": "Explicit",
+          "excerpt": "作為客戶端主要窗口，負責日常溝通與關係維護"
         }
       ]
     },
@@ -1699,32 +1622,25 @@
       "posting_date": "20261119",
       "job_description_original": "【 職缺簡介】\n我們正在尋找具備產品管理思維及市場敏銳度的 AIDC 產品經理，負責產品線規劃、市場分析、原廠合作及產品推廣，串聯產品、業務與技術資源，將產品優勢轉化為市場競爭力與營運成果。\n\n如果你熟悉條碼、RFID、標籤列印或行動終端設備，並",
       "job_title_en": "AIDC Product Manager",
-      "summary_en": "This role manages the AIDC product line, requiring market sensitivity to bridge product, sales, and technical resources. It focuses on converting product advantages into market competitiveness through vendor collaboration and strategic planning.",
-      "summary_zh": "此職位管理 AIDC 產品線，需要市場敏銳度來串聯產品、業務與技術資源。重點在於透過原廠合作與策略規劃，將產品優勢轉化為市場競爭力。",
+      "summary_en": "This role manages AIDC product lines, including Barcode and RFID technologies, through market analysis and vendor collaboration. It aims to translate product advantages into market competitiveness and operational success.",
+      "summary_zh": "此職位透過市場分析和原廠合作，管理包括條碼和 RFID 技術在內的 AIDC 產品線。其目標是將產品優勢轉化為市場競爭力和營運成果。",
       "classification": "PM",
-      "rationale_en": "The role emphasizes product line planning, market analysis, and vendor management, which are strategic product management functions.",
-      "rationale_zh": "該職位強調產品線規劃、市場分析和原廠管理，這些都是策略性產品管理的職能。",
+      "rationale_en": "The focus is on product line planning, market sensitivity, and vendor management to drive business results.",
+      "rationale_zh": "重點在於產品線規劃、市場敏銳度和原廠管理，以推動業務成果。",
       "competencies": [
         {
           "category": "Knowledge",
-          "name_en": "AIDC Technology (RFID/Barcode)",
-          "name_zh": "AIDC 技術 (RFID/條碼)",
+          "name_en": "AIDC Domain Knowledge",
+          "name_zh": "AIDC 領域知識",
           "evidence_type": "Explicit",
           "excerpt": "熟悉條碼、RFID、標籤列印或行動終端設備"
         },
         {
           "category": "Skills",
           "name_en": "Vendor Relationship Management",
-          "name_zh": "供應商關係管理",
+          "name_zh": "原廠關係管理",
           "evidence_type": "Explicit",
-          "excerpt": "原廠合作及產品推廣"
-        },
-        {
-          "category": "Skills",
-          "name_en": "Market Analysis",
-          "name_zh": "市場分析",
-          "evidence_type": "Explicit",
-          "excerpt": "負責產品線規劃、市場分析"
+          "excerpt": "負責產品線規劃、市場分析、原廠合作"
         },
         {
           "category": "Attitudes",
@@ -1746,32 +1662,32 @@
       "posting_date": "20261120",
       "job_description_original": "識與流程管理能力，協助公司持續優化產品品質及開發流程。\n未來可依據專業能力與工作經驗，朝資深產品經理、產品開發主管或產品管理相關職務發展。\n",
       "job_title_en": "Product Manager",
-      "summary_en": "This role focuses on enhancing product quality and streamlining development processes within the organization. It offers a clear career trajectory toward senior leadership in product management or development.",
-      "summary_zh": "此職位專注於提升產品品質並優化公司的開發流程。職涯發展路徑明確，可朝向資深產品經理或產品開發主管等領導職務晉升。",
+      "summary_en": "This role focuses on optimizing product quality and development processes to ensure continuous improvement. It provides a clear career trajectory toward senior product management or leadership positions based on professional performance.",
+      "summary_zh": "此職位專注於優化產品品質與開發流程，確保公司產品持續進步。該職位提供明確的職涯發展路徑，可依表現晉升至資深產品經理或產品開發主管等領導職務。",
       "classification": "PM",
-      "rationale_en": "The role is explicitly titled Product Manager and focuses on the long-term optimization of product quality and development lifecycles.",
-      "rationale_zh": "職位名稱明確為產品經理，且工作重點在於產品品質與開發流程的長期優化。",
+      "rationale_en": "The job description emphasizes product quality optimization and long-term product management career development, which are core PM responsibilities.",
+      "rationale_zh": "工作描述強調產品品質優化與長期的產品管理職涯發展，這些皆屬於產品經理的核心職責。",
       "competencies": [
         {
           "category": "Knowledge",
-          "name_en": "Product Quality Standards",
-          "name_zh": "產品品質標準",
+          "name_en": "Process Management",
+          "name_zh": "流程管理",
           "evidence_type": "Explicit",
-          "excerpt": "優化產品品質"
+          "excerpt": "流程管理能力"
         },
         {
           "category": "Skills",
-          "name_en": "Development Process Optimization",
-          "name_zh": "開發流程優化",
+          "name_en": "Product Quality Optimization",
+          "name_zh": "產品品質優化",
           "evidence_type": "Explicit",
-          "excerpt": "開發流程"
+          "excerpt": "協助公司持續優化產品品質"
         },
         {
           "category": "Attitudes",
-          "name_en": "Professional Growth Orientation",
-          "name_zh": "專業成長導向",
+          "name_en": "Professional Growth Mindset",
+          "name_zh": "專業成長心態",
           "evidence_type": "Inferred",
-          "excerpt": "朝資深產品經理...發展"
+          "excerpt": "未來可依據專業能力與工作經驗，朝資深產品經理、產品開發主管或產品管理相關職務發展"
         }
       ]
     },
@@ -1786,39 +1702,46 @@
       "posting_date": "20261118",
       "job_description_original": "產品定義與規格制定 (Product Definition)\n1. 技術藍圖規畫： 定義 Inyde BIOS Kernel 的長期發展藍圖，包含對 UEFI 標準的追隨  與自研技術的開發。\n2. 需求分析： 收集來自 OEM/ODM 客戶以及內部硬體部門的需求，將其轉化為詳細的產品需求文件 (PRD)。\n3. 功能權重排序： 在研發資源有限的情況下，決定核心功能的開發優先順序（如：Security Boot, Redfish 支援, Overclocking 功能等）。\n\n跨部門協作與專案管理 (Cross-functional Leadership)\n1. 研發橋樑： 擔任 BIOS 工程師與市場行銷/業務之間的翻譯官，確保開發方向符合市場趨勢。\n2. 進度控管： 監控開發里程碑，解決開發過程中的資源衝突，確保產品準時交付 (Time-to-Market)。\n\n生態系與合作夥伴管理 (Ecosystem Management)\n1. 供應商對接： 與矽智財廠商（如 Intel, AMD, NVIDIA）或周邊Device/ Chip vender (如Sandisk, Kingston, Realtek )保持密切聯繫，獲取最新的參考程式碼 (Reference Code) 與技術支援。\n2. 合規性確保： 確保 BIOS 核心符合行業標準（如 NIST 安全規範、Windows 標誌認證）。\n\n市場競爭分析 (Market Intelligence)\n1. 競爭者研究： 分析競爭對手的優劣勢。\n2. 技術推廣： 準備產品技術簡報，協助業務團隊向客戶展示 BIOS 核心的獨特性與優勢。\n",
       "job_title_en": "BIOS Product Manager",
-      "summary_en": "This technical PM role involves defining the BIOS kernel roadmap and translating complex requirements from OEM/ODM clients into PRDs. It requires balancing technical standards with resource prioritization and cross-functional leadership to ensure timely delivery.",
-      "summary_zh": "此技術產品經理職位負責定義 BIOS 核心發展藍圖，並將 OEM/ODM 客戶需求轉化為產品需求文件。需在有限資源下進行功能排序，並擔任研發與市場間的橋樑，確保產品如期交付。",
+      "summary_en": "A highly technical PM role responsible for defining BIOS kernel roadmaps and translating complex requirements into PRDs. It involves managing the ecosystem with major silicon vendors like Intel and AMD while ensuring industry standard compliance.",
+      "summary_zh": "這是一個高度技術性的產品經理職位，負責定義 BIOS 核心藍圖並將複雜需求轉化為產品需求文件（PRD）。工作內容包含管理與 Intel、AMD 等主要晶片廠商的生態系合作，並確保符合產業標準。",
       "classification": "Hybrid",
-      "rationale_en": "While it involves product definition (PM), it also emphasizes progress monitoring, milestone management, and resource conflict resolution (PjM).",
-      "rationale_zh": "職責涵蓋產品定義（PM）以及進度監控、里程碑管理與資源衝突解決（PjM），具備混合職能特徵。",
+      "rationale_en": "The role combines product definition (PM) with progress monitoring and resource conflict resolution (PjM) to ensure time-to-market.",
+      "rationale_zh": "此職位結合了產品定義（PM）與進度監控及資源衝突解決（PjM），以確保產品準時上市。",
       "competencies": [
         {
           "category": "Knowledge",
-          "name_en": "UEFI/BIOS Technical Standards",
-          "name_zh": "UEFI/BIOS 技術標準",
+          "name_en": "UEFI Standards & BIOS Architecture",
+          "name_zh": "UEFI 標準與 BIOS 架構",
           "evidence_type": "Explicit",
-          "excerpt": "UEFI 標準"
+          "excerpt": "定義 Inyde BIOS Kernel 的長期發展藍圖，包含對 UEFI 標準的追隨"
         },
         {
           "category": "Skills",
-          "name_en": "PRD Documentation",
-          "name_zh": "產品需求文件撰寫",
+          "name_en": "PRD Writing & Requirement Analysis",
+          "name_zh": "PRD 撰寫與需求分析",
           "evidence_type": "Explicit",
-          "excerpt": "轉化為詳細的產品需求文件 (PRD)"
+          "excerpt": "將其轉化為詳細的產品需求文件 (PRD)"
         },
         {
           "category": "Skills",
-          "name_en": "Milestone Management",
-          "name_zh": "里程碑管理",
+          "name_en": "Ecosystem & Vendor Management",
+          "name_zh": "生態系與供應商管理",
           "evidence_type": "Explicit",
-          "excerpt": "監控開發里程碑"
+          "excerpt": "與矽智財廠商（如 Intel, AMD, NVIDIA）或周邊Device/ Chip vender保持密切聯繫"
+        },
+        {
+          "category": "Skills",
+          "name_en": "Project Progress Control",
+          "name_zh": "專案進度控管",
+          "evidence_type": "Explicit",
+          "excerpt": "監控開發里程碑，解決開發過程中的資源衝突"
         },
         {
           "category": "Attitudes",
-          "name_en": "Strategic Prioritization",
-          "name_zh": "策略性優先順序排序",
-          "evidence_type": "Explicit",
-          "excerpt": "決定核心功能的開發優先順序"
+          "name_en": "Cross-functional Leadership",
+          "name_zh": "跨部門領導力",
+          "evidence_type": "Inferred",
+          "excerpt": "擔任 BIOS 工程師與市場行銷/業務之間的翻譯官"
         }
       ]
     },
@@ -1832,40 +1755,40 @@
       "salary_display": "Not provided",
       "posting_date": "20261123",
       "job_description_original": "1. 負責公司代理之資通訊、資安及企業級 IT 解決方案產品之產品規劃與管理\n2. 規劃產品定位、上市策略（Go-To-Market）與市場推廣計畫\n3. 與原廠進行產品、技術、商務及產品發展方向之溝通與協調\n4. 支援業務及通路夥伴進行產品簡報、解決方案說明與競品分析\n5. 規劃並執行產品相關教育訓練、行銷活動與客戶說明會\n6. 蒐集市場趨勢與客戶需求，進行分析並提出產品建議\n7. 協助重要專案、標案及關鍵客戶之產品面支援\n8. 跨部門協作（業務、技術、行銷），提升產品銷售與市場競爭力\n",
-      "job_title_en": "ICT Solutions Product Manager",
-      "summary_en": "This position manages ICT and cybersecurity solutions, focusing on GTM strategies and vendor coordination. The role supports sales teams through competitive analysis, product presentations, and marketing activities to drive market share.",
-      "summary_zh": "此職位負責資通訊與資安解決方案的產品規劃，重點在於制定上市策略與原廠溝通。透過競品分析、產品簡報及行銷活動支援業務團隊，以提升產品的市場競爭力。",
+      "job_title_en": "Product Manager (ICT/Security Solutions)",
+      "summary_en": "Responsible for the strategic planning and market promotion of ICT and cybersecurity solutions. The role bridges the gap between original manufacturers and sales channels to drive business growth and competitive advantage.",
+      "summary_zh": "負責資通訊與資安解決方案的策略規劃與市場推廣。此職位擔任原廠與銷售通路之間的橋樑，旨在推動業務成長並提升市場競爭力。",
       "classification": "PM",
-      "rationale_en": "The role focuses on product lifecycle management, GTM strategy, and vendor relations within a solution-based business model.",
-      "rationale_zh": "職責集中於產品生命週期管理、上市策略制定以及在解決方案商業模式下的原廠關係維護。",
+      "rationale_en": "The focus is on Go-To-Market (GTM) strategy, product positioning, and vendor coordination, which are typical for a solution-based PM.",
+      "rationale_zh": "重點在於上市策略（GTM）、產品定位及原廠協調，這是典型的解決方案產品經理職責。",
       "competencies": [
         {
           "category": "Knowledge",
-          "name_en": "Go-To-Market (GTM) Strategy",
-          "name_zh": "上市策略",
+          "name_en": "Go-To-Market Strategy",
+          "name_zh": "上市策略規劃",
           "evidence_type": "Explicit",
-          "excerpt": "上市策略（Go-To-Market）"
+          "excerpt": "規劃產品定位、上市策略（Go-To-Market）與市場推廣計畫"
         },
         {
           "category": "Skills",
           "name_en": "Competitive Analysis",
-          "name_zh": "競品分析",
+          "name_zh": "競爭對手分析",
           "evidence_type": "Explicit",
-          "excerpt": "競品分析"
+          "excerpt": "支援業務及通路夥伴進行產品簡報、解決方案說明與競品分析"
         },
         {
           "category": "Skills",
-          "name_en": "Product Training & Enablement",
-          "name_zh": "產品教育訓練與賦能",
+          "name_en": "Vendor Relationship Management",
+          "name_zh": "原廠關係管理",
           "evidence_type": "Explicit",
-          "excerpt": "規劃並執行產品相關教育訓練"
+          "excerpt": "與原廠進行產品、技術、商務及產品發展方向之溝通與協調"
         },
         {
           "category": "Attitudes",
-          "name_en": "Cross-functional Collaboration",
-          "name_zh": "跨部門協作",
-          "evidence_type": "Explicit",
-          "excerpt": "跨部門協作"
+          "name_en": "Sales-Oriented Support",
+          "name_zh": "業務導向支援",
+          "evidence_type": "Inferred",
+          "excerpt": "跨部門協作（業務、技術、行銷），提升產品銷售與市場競爭力"
         }
       ]
     },
@@ -1879,40 +1802,40 @@
       "salary_display": "Not provided",
       "posting_date": "20261111",
       "job_description_original": "- 負責會員與課程系統的成長型產品規劃與指標管理。\n- 設計實驗、建立追蹤，持續優化轉換率、留存與營收。\n- 與工程/設計/行銷協作推進功能上線與體驗改善。\n- 盤點營運痛點，導入自動化與AI工具提升效率。\n- 追蹤競品與市場趨勢，提出可執行的成長策略。\n\n承擔用戶成長與營收提升的關鍵角色，透過實驗與數據驅動迭代產品。\n如果你喜歡用數據實驗驅動成長，這裡有舞台展現你的影響力！",
-      "job_title_en": "AI Agent Growth Product Manager",
-      "summary_en": "This growth-focused PM role centers on optimizing user conversion and retention for AI-driven systems through data experimentation. It involves identifying operational pain points and implementing AI tools to drive revenue and efficiency.",
-      "summary_zh": "此成長型產品經理職位核心在於透過數據實驗優化 AI 系統的轉換率與留存率。職責包含盤點營運痛點並導入 AI 工具，以數據驅動產品迭代並達成營收成長目標。",
+      "job_title_en": "AI Agent Product Manager (Growth)",
+      "summary_en": "A growth-focused PM role that utilizes data-driven experiments and AI tools to optimize user conversion and retention. It requires a strong analytical mindset to identify operational pain points and implement automated solutions.",
+      "summary_zh": "這是一個專注於成長的產品經理職位，利用數據驅動的實驗和 AI 工具來優化用戶轉換與留存。需要強大的分析思維來識別營運痛點並實施自動化解決方案。",
       "classification": "PM",
-      "rationale_en": "This is a specialized Growth PM role focused on product metrics, user experience optimization, and data-driven iteration.",
-      "rationale_zh": "這是一個專門的成長型產品經理職位，專注於產品指標、用戶體驗優化及數據驅動的產品迭代。",
+      "rationale_en": "The role is centered on product growth metrics, user experience optimization, and feature iteration based on data.",
+      "rationale_zh": "此職位核心在於產品成長指標、用戶體驗優化以及基於數據的功能迭代。",
       "competencies": [
         {
           "category": "Knowledge",
-          "name_en": "Growth Metrics & KPI Management",
-          "name_zh": "成長指標與 KPI 管理",
+          "name_en": "Growth Hacking & Metric Management",
+          "name_zh": "成長駭客與指標管理",
           "evidence_type": "Explicit",
-          "excerpt": "指標管理"
+          "excerpt": "負責會員與課程系統的成長型產品規劃與指標管理"
         },
         {
           "category": "Skills",
-          "name_en": "A/B Testing & Experimentation",
-          "name_zh": "A/B 測試與實驗設計",
+          "name_en": "Data-Driven Experiment Design",
+          "name_zh": "數據驅動實驗設計",
           "evidence_type": "Explicit",
-          "excerpt": "設計實驗、建立追蹤"
+          "excerpt": "設計實驗、建立追蹤，持續優化轉換率、留存與營收"
         },
         {
-          "category": "Knowledge",
-          "name_en": "AI & Automation Tools",
-          "name_zh": "AI 與自動化工具",
+          "category": "Skills",
+          "name_en": "AI & Automation Integration",
+          "name_zh": "AI 與自動化整合",
           "evidence_type": "Explicit",
-          "excerpt": "導入自動化與AI工具"
+          "excerpt": "盤點營運痛點，導入自動化與AI工具提升效率"
         },
         {
           "category": "Attitudes",
-          "name_en": "Data-Driven Iteration",
-          "name_zh": "數據驅動迭代",
-          "evidence_type": "Explicit",
-          "excerpt": "數據驅動迭代產品"
+          "name_en": "Iterative Mindset",
+          "name_zh": "迭代思維",
+          "evidence_type": "Inferred",
+          "excerpt": "透過實驗與數據驅動迭代產品"
         }
       ]
     },
@@ -1926,47 +1849,40 @@
       "salary_display": "Not provided",
       "posting_date": "20261120",
       "job_description_original": "工作內容\n我們正在尋找具備藥品行銷策略與產品管理能力的夥伴，加入保瑞聯邦（Bora Health）藥品行銷團隊！\n本職位將負責處方藥產品的市場策略、品牌推廣及業績成長，並參與未來腫瘤新產品的上市規劃。透過市場分析、醫療專業人員溝通及跨部門合作，推動產品在醫院通路的發展與市場拓展。\n\n主要工作職責\n1. 產品策略與市場發展\n負責處方藥產品定位、年度行銷策略及銷售目標規劃。\n分析市場趨勢、競爭產品及臨床需求，發掘市場成長機會。\n與業務團隊合作，推動醫院列名、既有客戶經營及產品用量成長。\n\n2. 新產品上市規劃（Product Launch）\n參與腫瘤新產品的市場評估、定位與上市策略制定。\n規劃產品上市時程、銷售預估及市場推廣計畫。\n協調法規、健保准入、供應鏈及業務團隊，推動上市準備與市場導入。\n\n3. 產品行銷與專業推廣\n規劃醫學研討會、醫師交流及產品推廣活動。\n建立並維護關鍵意見領袖（KOL）關係，掌握臨床需求及市場動態。\n製作產品行銷素材、醫學簡報及業務訓練內容，提升產品專業溝通成效。\n\n4. 市場分析與績效管理\n追蹤產品銷售表現、醫院列名進度及市場競爭動態。\n建立並分析產品 KPI，提出具體改善及成長方案。\n管理年度行銷預算（A&P Budget），評估行銷活動效益並優化資源配置。",
-      "job_title_en": "Pharmaceutical Product Manager (Prescription Drugs)",
-      "summary_en": "This pharmaceutical PM role focuses on market strategy and brand promotion for prescription drugs, specifically in the oncology sector. It involves managing the entire product lifecycle from launch planning to KOL relationship maintenance and budget optimization.",
-      "summary_zh": "此藥品產品經理職位負責處方藥（特別是腫瘤領域）的市場策略與品牌推廣。工作涵蓋從新產品上市規劃到維護關鍵意見領袖（KOL）關係，並管理行銷預算以優化銷售績效。",
+      "job_title_en": "Pharmaceutical Marketing Product Manager",
+      "summary_en": "Focuses on the marketing strategy and brand management of prescription drugs, particularly in the oncology sector. The role involves managing KOL relationships, hospital listings, and A&P budgets to drive clinical adoption.",
+      "summary_zh": "專注於處方藥（特別是腫瘤領域）的行銷策略與品牌管理。工作內容包括管理關鍵意見領袖（KOL）關係、醫院列名以及行銷預算，以推動臨床採用。",
       "classification": "PM",
-      "rationale_en": "The role involves strategic marketing, brand management, and clinical stakeholder engagement specific to the pharmaceutical industry.",
-      "rationale_zh": "職責涉及製藥產業特有的策略行銷、品牌管理以及臨床利害關係人經營。",
+      "rationale_en": "This is a classic Marketing PM role in the pharmaceutical industry, focusing on market strategy, lifecycle management, and brand growth.",
+      "rationale_zh": "這是醫藥產業中典型的行銷產品經理職位，專注於市場策略、生命週期管理與品牌成長。",
       "competencies": [
         {
           "category": "Knowledge",
-          "name_en": "Prescription Drug Positioning",
-          "name_zh": "處方藥產品定位",
+          "name_en": "Pharmaceutical Market Access",
+          "name_zh": "醫藥市場准入",
           "evidence_type": "Explicit",
-          "excerpt": "處方藥產品定位"
+          "excerpt": "協調法規、健保准入、供應鏈及業務團隊，推動上市準備與市場導入"
         },
         {
           "category": "Skills",
           "name_en": "KOL Relationship Management",
-          "name_zh": "關鍵意見領袖關係維護",
+          "name_zh": "關鍵意見領袖關係管理",
           "evidence_type": "Explicit",
-          "excerpt": "建立並維護關鍵意見領袖（KOL）關係"
-        },
-        {
-          "category": "Knowledge",
-          "name_en": "Product Launch Planning",
-          "name_zh": "新產品上市規劃",
-          "evidence_type": "Explicit",
-          "excerpt": "新產品上市規劃（Product Launch）"
+          "excerpt": "建立並維護關鍵意見領袖（KOL）關係，掌握臨床需求及市場動態"
         },
         {
           "category": "Skills",
           "name_en": "Marketing Budget Management",
           "name_zh": "行銷預算管理",
           "evidence_type": "Explicit",
-          "excerpt": "管理年度行銷預算"
+          "excerpt": "管理年度行銷預算（A&P Budget），評估行銷活動效益並優化資源配置"
         },
         {
           "category": "Attitudes",
-          "name_en": "Clinical Demand Sensitivity",
-          "name_zh": "臨床需求敏感度",
-          "evidence_type": "Explicit",
-          "excerpt": "掌握臨床需求"
+          "name_en": "Strategic Market Sensitivity",
+          "name_zh": "策略性市場敏銳度",
+          "evidence_type": "Inferred",
+          "excerpt": "分析市場趨勢、競爭產品及臨床需求，發掘市場成長機會"
         }
       ]
     },
@@ -1981,11 +1897,11 @@
       "posting_date": "20261112",
       "job_description_original": "•AIoT智慧醫療新產品\n•Medical Device × Software Integration\n•Cloud / AI / IoT/ Web/ APP\n•從0到1產品開發\n•高度參與產品架構及Roadmap\n•與國際客戶及技術夥伴合作\n•具備產品商業化發展機會\n•整合方案規格制定",
       "job_title_en": "AIoT Product Manager",
-      "summary_en": "This role focuses on the end-to-end development of AIoT medical devices, integrating hardware with software, cloud, and mobile apps. It requires a strategic mindset to handle product roadmaps and international collaborations for commercial success.",
-      "summary_zh": "此職位專注於AIoT智慧醫療產品的從零到一開發，整合硬體、軟體、雲端及行動應用。需具備高度的產品架構規劃能力，並與國際夥伴合作推動產品商業化。",
+      "summary_en": "This role focuses on the end-to-end development of AIoT medical devices, requiring a strong grasp of software-hardware integration and cloud technologies. The candidate will lead product strategy from inception to commercialization, collaborating with international partners to define technical specifications.",
+      "summary_zh": "此職位專注於 AIoT 醫療器材的端到端開發，需要深厚的軟硬體整合與雲端技術背景。候選人將主導從 0 到 1 的產品策略與商業化進程，並與國際夥伴合作制定技術規格。",
       "classification": "PM",
-      "rationale_en": "The job focuses on product roadmap, 0-to-1 development, and commercialization strategy, which are core Product Management functions.",
-      "rationale_zh": "該職位強調產品藍圖規劃、從0到1的開發以及商業化策略，屬於典型的產品經理職責。",
+      "rationale_en": "The role emphasizes product roadmap ownership, '0 to 1' development, and commercialization strategy, which are core Product Management functions.",
+      "rationale_zh": "該職位強調產品路線圖（Roadmap）的所有權、從 0 到 1 的開發以及商業化策略，這些皆為產品管理的核心職能。",
       "competencies": [
         {
           "category": "Knowledge",
@@ -1997,14 +1913,14 @@
         {
           "category": "Skills",
           "name_en": "Product Roadmap Planning",
-          "name_zh": "產品藍圖規劃",
+          "name_zh": "產品路線圖規劃",
           "evidence_type": "Explicit",
           "excerpt": "高度參與產品架構及Roadmap"
         },
         {
           "category": "Attitudes",
           "name_en": "Entrepreneurial Initiative",
-          "name_zh": "創業家精神",
+          "name_zh": "創業家主動性",
           "evidence_type": "Inferred",
           "excerpt": "從0到1產品開發"
         }
@@ -2020,17 +1936,17 @@
       "salary_display": "Not provided",
       "posting_date": "20261123",
       "job_description_original": "工作內容：\n\n1. 根據客戶需求（醫療機構/企業），設計AI醫療整體解決方案。\n2. 整合產品、演算法、數據與應用場景，形成可商業化提案。\n3. 與客戶經理合作，參與客戶需求訪談與技術溝通。\n4. 主導或支援提案簡報（Solution Pitch",
-      "job_title_en": "Product Manager (AI Medical Solutions)",
-      "summary_en": "The position involves designing comprehensive AI medical solutions by bridging technical algorithms with real-world clinical needs. Key responsibilities include solution pitching and translating customer requirements into commercialized proposals.",
-      "summary_zh": "此職位負責設計AI醫療整體解決方案，將技術演算法與臨床需求結合。主要職責包括技術提案簡報，並將客戶需求轉化為可商業化的方案。",
+      "job_title_en": "AI Medical Solution Product Manager",
+      "summary_en": "The position involves designing comprehensive AI medical solutions by integrating algorithms and data into commercial proposals. It requires a bridge between technical feasibility and client needs through solution pitching and requirement interviews.",
+      "summary_zh": "此職位涉及設計全面的 AI 醫療解決方案，將演算法與數據整合至商業提案中。需透過方案簡報與需求訪談，在技術可行性與客戶需求之間架起橋樑。",
       "classification": "PM",
-      "rationale_en": "The role emphasizes solution design, commercialization, and market-facing activities rather than internal project scheduling.",
-      "rationale_zh": "此職位側重於解決方案設計、商業化及市場對接，而非內部的專案時程管理。",
+      "rationale_en": "The focus is on solution design, commercialization, and market-facing activities rather than internal project scheduling or resource tracking.",
+      "rationale_zh": "重點在於解決方案設計、商業化及面向市場的活動，而非內部的專案時程控管或資源追蹤。",
       "competencies": [
         {
           "category": "Knowledge",
           "name_en": "AI & Algorithm Application",
-          "name_zh": "人工智慧與演算法應用",
+          "name_zh": "AI 與演算法應用",
           "evidence_type": "Explicit",
           "excerpt": "整合產品、演算法、數據與應用場景"
         },
@@ -2042,9 +1958,9 @@
           "excerpt": "主導或支援提案簡報（Solution Pitch"
         },
         {
-          "category": "Skills",
-          "name_en": "Requirement Interviewing",
-          "name_zh": "需求訪談",
+          "category": "Attitudes",
+          "name_en": "Customer-Centric Discovery",
+          "name_zh": "以客戶為中心的需求探勘",
           "evidence_type": "Explicit",
           "excerpt": "參與客戶需求訪談與技術溝通"
         }
@@ -2060,32 +1976,32 @@
       "salary_display": "Not provided",
       "posting_date": "20261124",
       "job_description_original": "1.產品推廣與銷售\n2.客戶關係經營\n3.解決方案諮詢\n4.主管交辦事宜",
-      "job_title_en": "PM Specialist / Product Manager",
-      "summary_en": "This role is primarily focused on the sales and promotion side of the product lifecycle, including customer relationship management and solution consulting. It appears to be a sales-oriented PM role rather than a technical development one.",
-      "summary_zh": "此職位主要專注於產品生命週期的銷售與推廣階段，包含客戶關係經營與方案諮詢。這是一個偏向業務性質的PM職位，而非技術開發導向。",
+      "job_title_en": "Product Specialist",
+      "summary_en": "This role is primarily centered on product promotion, sales, and maintaining client relationships. It functions more as a sales-support or account management role rather than a traditional product development position.",
+      "summary_zh": "此職位主要圍繞產品推廣、銷售及維護客戶關係。其職能更接近銷售支援或客戶經理，而非傳統的產品開發職位。",
       "classification": "Other",
-      "rationale_en": "The job description focuses almost entirely on sales, promotion, and customer relations, which aligns more with Sales or Account Management.",
-      "rationale_zh": "職位描述幾乎完全集中在銷售、推廣和客戶關係，這更符合業務或客戶經理的職能。",
+      "rationale_en": "The job description lists sales and promotion as primary tasks, lacking core PM/PjM responsibilities like lifecycle management or project execution.",
+      "rationale_zh": "工作說明將銷售與推廣列為主要任務，缺乏產品生命週期管理或專案執行等核心 PM/PjM 職責。",
       "competencies": [
         {
-          "category": "Skills",
-          "name_en": "Product Promotion & Sales",
-          "name_zh": "產品推廣與銷售",
+          "category": "Knowledge",
+          "name_en": "Sales & Promotion Strategy",
+          "name_zh": "銷售與推廣策略",
           "evidence_type": "Explicit",
           "excerpt": "1.產品推廣與銷售"
         },
         {
           "category": "Skills",
-          "name_en": "Customer Relationship Management",
-          "name_zh": "客戶關係經營",
+          "name_en": "Client Relationship Management",
+          "name_zh": "客戶關係管理",
           "evidence_type": "Explicit",
           "excerpt": "2.客戶關係經營"
         },
         {
-          "category": "Knowledge",
-          "name_en": "Solution Consulting",
-          "name_zh": "解決方案諮詢",
-          "evidence_type": "Explicit",
+          "category": "Attitudes",
+          "name_en": "Service-Oriented Mindset",
+          "name_zh": "服務導向思維",
+          "evidence_type": "Inferred",
           "excerpt": "3.解決方案諮詢"
         }
       ]
@@ -2100,33 +2016,33 @@
       "salary_display": "Not provided",
       "posting_date": "20261115",
       "job_description_original": "【把技術、產品、客戶需求與市場機會串在一起】\n建菱科技正在尋找一位具備整合能力與市場敏銳度的 產品經理 PM／產品企劃。\n我們的產品橫跨醫療設備、智慧健康、光療科技、復健設備、APP、雲端平台與售後服務。產品經理將扮演研發、生產、業務、客戶與市場",
-      "job_title_en": "Product Manager",
-      "summary_en": "This role acts as a central hub connecting R&D, production, and sales to identify market opportunities in the medical and health-tech sectors. It requires high integration skills to manage diverse product lines including hardware and cloud platforms.",
-      "summary_zh": "此職位擔任研發、生產與業務之間的橋樑，旨在發掘醫療與健康科技領域的市場機會。需具備高度整合能力，管理涵蓋硬體設備與雲端平台的多元產品線。",
+      "job_title_en": "Integrated Product Manager",
+      "summary_en": "This role acts as a central hub connecting R&D, production, and sales across diverse medical and wellness hardware/software products. It requires high market sensitivity to identify opportunities and translate them into product requirements.",
+      "summary_zh": "此職位擔任研發、生產與銷售之間的中心樞紐，橫跨多樣化的醫療與健康軟硬體產品。需要高度的市場敏銳度以識別機會並將其轉化為產品需求。",
       "classification": "PM",
-      "rationale_en": "The core mission is to connect technology with market opportunities and manage the product planning process.",
-      "rationale_zh": "核心任務是將技術與市場機會串接，並負責產品企劃與整合過程。",
+      "rationale_en": "The description emphasizes market opportunity identification and cross-functional integration for product planning.",
+      "rationale_zh": "說明強調了市場機會識別以及用於產品企劃的跨部門整合。",
       "competencies": [
         {
-          "category": "Skills",
-          "name_en": "Cross-functional Integration",
-          "name_zh": "跨部門整合能力",
+          "category": "Knowledge",
+          "name_en": "Cross-Domain Product Integration",
+          "name_zh": "跨領域產品整合",
           "evidence_type": "Explicit",
-          "excerpt": "扮演研發、生產、業務、客戶與市場"
+          "excerpt": "把技術、產品、客戶需求與市場機會串在一起"
         },
         {
-          "category": "Attitudes",
+          "category": "Skills",
           "name_en": "Market Sensitivity",
           "name_zh": "市場敏銳度",
           "evidence_type": "Explicit",
           "excerpt": "具備整合能力與市場敏銳度"
         },
         {
-          "category": "Knowledge",
-          "name_en": "HealthTech Domain Knowledge",
-          "name_zh": "健康科技領域知識",
-          "evidence_type": "Explicit",
-          "excerpt": "橫跨醫療設備、智慧健康、光療科技"
+          "category": "Attitudes",
+          "name_en": "Collaborative Leadership",
+          "name_zh": "協作領導力",
+          "evidence_type": "Inferred",
+          "excerpt": "扮演研發、生產、業務、客戶與市場"
         }
       ]
     },
@@ -2140,40 +2056,33 @@
       "salary_display": "Not provided",
       "posting_date": "20261118",
       "job_description_original": "本職位負責公司雲平台產品之規劃、設計與推動，深入理解雲端技術與使用者需求，與研發、營運及商務團隊合作，推動產品落地與持續優化。\n\n工作內容：\n產品管理\n• 規劃與管理雲平台產品路線圖（Roadmap）。\n• 蒐集市場趨勢、客戶需求與競品資訊，產出產品需求文件（PRD）。\n• 追蹤產品成效指標（使用率、穩定性、滿意度）以支援決策。\n• 與工程、架構及維運團隊合作，推動產品開發與上線。\n• 規劃雲平台服務模組與功能範疇（IaaS、PaaS、Kubernetes、監控、資安等）。\n• 管理產品生命週期，持續優化效能、穩定性與使用者體驗。\n• 與內外部利害關係人對齊產品定位、核心價值與技術方向。\n• 支援售前與業務拓展（客戶說明、產品文件、技術提案與投標）。\n\n工作地點(可選擇淡水/新竹辦公室辦公)：\n淡水辦公室：新北市淡水區中正東路二段177號\n新竹辦公室：新竹市東區慈雲路118 號25樓之1 \n\n＊本職務需配合業務需求拜訪客戶，或支援公司重要商務活動。\n＊非外派職務，但需配合業務需求拜訪客戶或支援公司重要商務活動(行銷活動出差...)。\n\n#平台開發企劃 #AI應用規劃",
-      "job_title_en": "Senior Product Manager",
-      "summary_en": "A senior role responsible for the full lifecycle of cloud platform products, from roadmap planning and PRD creation to performance tracking. It involves deep technical collaboration with engineering teams and supporting pre-sales activities.",
-      "summary_zh": "負責雲平台產品全生命週期的資深職位，涵蓋藍圖規劃、PRD撰寫及成效追蹤。需與工程團隊深度技術協作，並支援售前業務活動。",
+      "job_title_en": "Senior Cloud Platform Product Manager",
+      "summary_en": "A senior role responsible for the full lifecycle of cloud platform services, including IaaS, PaaS, and Kubernetes. The candidate must manage roadmaps, write PRDs, and align technical directions with business stakeholders.",
+      "summary_zh": "負責雲端平台服務（包括 IaaS、PaaS 和 Kubernetes）全生命週期的資深職位。候選人必須管理產品路線圖、撰寫 PRD，並使技術方向與業務利害關係人保持一致。",
       "classification": "PM",
-      "rationale_en": "The role covers comprehensive product management duties including roadmap, PRD, and lifecycle management for a technical platform.",
-      "rationale_zh": "該職位涵蓋了完整的產品管理職責，包括技術平台的藍圖規劃、PRD撰寫及生命週期管理。",
+      "rationale_en": "The role is heavily focused on product planning, PRD creation, and lifecycle management of a technical platform.",
+      "rationale_zh": "該職位高度專注於技術平台的產品規劃、PRD 撰寫及生命週期管理。",
       "competencies": [
         {
           "category": "Knowledge",
-          "name_en": "Cloud Infrastructure (IaaS/PaaS)",
-          "name_zh": "雲端基礎設施知識",
+          "name_en": "Cloud Infrastructure (IaaS/PaaS/K8s)",
+          "name_zh": "雲端基礎架構 (IaaS/PaaS/K8s)",
           "evidence_type": "Explicit",
           "excerpt": "規劃雲平台服務模組與功能範疇（IaaS、PaaS、Kubernetes、監控、資安等）"
         },
         {
           "category": "Skills",
-          "name_en": "Product Requirements Documentation",
+          "name_en": "Product Requirement Documentation (PRD)",
           "name_zh": "產品需求文件撰寫",
           "evidence_type": "Explicit",
           "excerpt": "產出產品需求文件（PRD）"
         },
         {
-          "category": "Skills",
-          "name_en": "Data-Driven Performance Tracking",
-          "name_zh": "數據驅動成效追蹤",
+          "category": "Attitudes",
+          "name_en": "Data-Driven Decision Making",
+          "name_zh": "數據驅動決策",
           "evidence_type": "Explicit",
           "excerpt": "追蹤產品成效指標（使用率、穩定性、滿意度）以支援決策"
-        },
-        {
-          "category": "Attitudes",
-          "name_en": "Stakeholder Alignment",
-          "name_zh": "利害關係人對齊",
-          "evidence_type": "Explicit",
-          "excerpt": "與內外部利害關係人對齊產品定位、核心價值與技術方向"
         }
       ]
     },
@@ -2187,24 +2096,24 @@
       "salary_display": "Not provided",
       "posting_date": "20261120",
       "job_description_original": "\n6、協助工程協調並積極與專案經理回報執行結果，確保各項工安任務限時完成無誤。\n7、落實職場環境整潔整理整頓，並配合公司政策完成主管交辦之工作任務。\n\n※ 進入廠區作業需嚴格遵守各項環境與工安規範（包含配合穿著無塵衣等規定）。\n\n※ 工程專案跨縣市",
-      "job_title_en": "Senior Safety Engineer / Site Supervisor",
-      "summary_en": "This role focuses on on-site safety management and engineering supervision within a semiconductor facility. The primary responsibility is ensuring compliance with safety protocols and reporting execution results to the Project Manager.",
-      "summary_zh": "此職位專注於半導體廠房的現場安全管理與工程監造。主要職責是確保各項工安任務符合規範，並向專案經理回報執行結果。",
+      "job_title_en": "Safety / Senior Engineer (Semiconductor Facility)",
+      "summary_en": "This role focuses on onsite safety management and construction supervision within a semiconductor facility environment. It is a technical execution role that supports project progress by reporting to the Project Manager and ensuring strict compliance with safety protocols.",
+      "summary_zh": "此職位專注於半導體廠務環境下的現場工安管理與監造執行。這是一個技術執行導向的角色，透過向專案經理回報進度並確保嚴格遵守工安規範來支持專案推進。",
       "classification": "Other",
-      "rationale_en": "The job description explicitly states the role reports to a Project Manager and focuses on safety engineering tasks rather than managing the project lifecycle.",
-      "rationale_zh": "職位描述明確指出該角色需向專案經理回報，且工作重點在於工安執行與現場監造，而非管理專案生命週期。",
+      "rationale_en": "The job description identifies the role as an engineer reporting to a Project Manager, focusing on safety compliance rather than overall project lifecycle management.",
+      "rationale_zh": "職位描述明確指出該角色為工程師並需向專案經理回報，工作重心在於工安合規而非整體的專案生命週期管理。",
       "competencies": [
         {
           "category": "Knowledge",
           "name_en": "Industrial Safety Regulations",
-          "name_zh": "工業安全法規",
+          "name_zh": "工安法規知識",
           "evidence_type": "Explicit",
           "excerpt": "落實職場環境整潔整理整頓，並配合公司政策完成主管交辦之工作任務。"
         },
         {
           "category": "Skills",
-          "name_en": "Site Supervision and Reporting",
-          "name_zh": "現場監造與進度回報",
+          "name_en": "Onsite Supervision and Reporting",
+          "name_zh": "現場監造與回報",
           "evidence_type": "Explicit",
           "excerpt": "協助工程協調並積極與專案經理回報執行結果"
         },
@@ -2228,25 +2137,25 @@
       "posting_date": "20261123",
       "job_description_original": "1.規劃及執行基金會服務專案 。\n2.規劃及執行衛生教育活動 。\n3.可配合因業務短期出差。\n4.國際事務與活動執行：規劃與執行國際醫療合作、公益活動及學術交流專案。\n5.英文官網內容更新等\n6.其他主管交辦業務 \n\n",
       "job_title_en": "Senior Specialist (Public Health / Optometry)",
-      "summary_en": "This position involves planning and executing public health service projects and international medical collaborations. It requires a blend of event coordination, international affairs management, and digital content maintenance.",
-      "summary_zh": "此職位涉及規劃與執行公共衛生服務專案及國際醫療合作。需要結合活動協調、國際事務管理以及數位內容維護的能力。",
+      "summary_en": "This position involves the planning and execution of public health service projects and international medical collaborations. It requires a mix of event coordination, international communication, and content management for digital platforms.",
+      "summary_zh": "此職位涉及公共衛生服務專案及國際醫療合作的規劃與執行。工作內容結合了活動協調、國際溝通以及數位平台的內容管理。",
       "classification": "PjM",
-      "rationale_en": "The core responsibilities revolve around the planning and execution of specific service-oriented projects and international events.",
-      "rationale_zh": "核心職責圍繞在特定服務導向專案與國際活動的規劃與執行。",
+      "rationale_en": "The role is centered on the execution and planning of specific service-oriented projects and international activities.",
+      "rationale_zh": "該職位核心在於執行與規劃特定的服務導向專案及國際活動。",
       "competencies": [
         {
           "category": "Knowledge",
-          "name_en": "International Medical Cooperation",
-          "name_zh": "國際醫療合作知識",
+          "name_en": "Public Health Project Planning",
+          "name_zh": "公衛專案規劃",
           "evidence_type": "Explicit",
-          "excerpt": "規劃與執行國際醫療合作、公益活動及學術交流專案。"
+          "excerpt": "規劃及執行基金會服務專案"
         },
         {
           "category": "Skills",
-          "name_en": "Project Planning and Execution",
-          "name_zh": "專案規劃與執行",
+          "name_en": "International Affairs Execution",
+          "name_zh": "國際事務執行",
           "evidence_type": "Explicit",
-          "excerpt": "規劃及執行基金會服務專案"
+          "excerpt": "國際事務與活動執行：規劃與執行國際醫療合作"
         },
         {
           "category": "Skills",
@@ -2254,13 +2163,6 @@
           "name_zh": "數位內容管理",
           "evidence_type": "Explicit",
           "excerpt": "英文官網內容更新等"
-        },
-        {
-          "category": "Attitudes",
-          "name_en": "Flexibility for Travel",
-          "name_zh": "出差彈性與適應力",
-          "evidence_type": "Explicit",
-          "excerpt": "可配合因業務短期出差。"
         }
       ]
     },
@@ -2274,33 +2176,33 @@
       "salary_display": "Not provided",
       "posting_date": "20261110",
       "job_description_original": "一、職位簡介（Job Summary）\n我們正在尋找一位具備專案整合、跨部門溝通及技術協調能力的專案經理，負責營建工程 AI 應用導入與政府補助相關專案之規劃及執行。\n此職位將作為客戶/業主、AI 技術開發團隊、產品團隊及公司管理階層之間的主要溝",
-      "job_title_en": "Project Manager (AI Construction & Gov Subsidies)",
-      "summary_en": "This role manages the integration of AI applications within the construction industry and handles government subsidy projects. It acts as a critical bridge between technical teams, clients, and management to ensure project delivery.",
-      "summary_zh": "此職位負責營建工程領域的 AI 應用導入與政府補助專案管理。作為技術團隊、客戶與管理層之間的橋樑，確保專案順利交付。",
+      "job_title_en": "Project Manager (Construction AI)",
+      "summary_en": "This role manages the integration of AI applications into construction engineering and oversees government-subsidized projects. It serves as a critical bridge between technical AI teams, management, and external clients.",
+      "summary_zh": "此職位負責將 AI 應用導入營建工程，並監督政府補助相關專案。它是 AI 技術團隊、管理層與外部客戶之間的重要溝通橋樑。",
       "classification": "PjM",
-      "rationale_en": "The focus is on the coordination, integration, and execution of specific technical and administrative projects within a defined scope.",
-      "rationale_zh": "重點在於特定技術與行政專案在定義範圍內的協調、整合與執行。",
+      "rationale_en": "The focus is on the planning and execution of specific AI implementation projects and government grant management.",
+      "rationale_zh": "重點在於特定 AI 導入專案與政府補助計畫的規劃與執行。",
       "competencies": [
         {
           "category": "Knowledge",
-          "name_en": "Government Subsidy Processes",
-          "name_zh": "政府補助專案流程",
+          "name_en": "Government Subsidy Project Management",
+          "name_zh": "政府補助專案管理",
           "evidence_type": "Explicit",
-          "excerpt": "負責營建工程 AI 應用導入與政府補助相關專案之規劃及執行。"
+          "excerpt": "負責營建工程 AI 應用導入與政府補助相關專案之規劃及執行"
         },
         {
           "category": "Skills",
-          "name_en": "Cross-functional Stakeholder Coordination",
-          "name_zh": "跨部門利害關係人協調",
+          "name_en": "Cross-functional Technical Coordination",
+          "name_zh": "跨部門技術協調",
           "evidence_type": "Explicit",
-          "excerpt": "作為客戶/業主、AI 技術開發團隊、產品團隊及公司管理階層之間的主要溝"
+          "excerpt": "具備專案整合、跨部門溝通及技術協調能力"
         },
         {
-          "category": "Skills",
-          "name_en": "Technical Integration Management",
-          "name_zh": "技術整合管理",
+          "category": "Attitudes",
+          "name_en": "Stakeholder Alignment",
+          "name_zh": "利益相關者協調",
           "evidence_type": "Inferred",
-          "excerpt": "具備專案整合、跨部門溝通及技術協調能力的專案經理"
+          "excerpt": "此職位將作為客戶/業主、AI 技術開發團隊、產品團隊及公司管理階層之間的主要溝"
         }
       ]
     },
@@ -2314,40 +2216,40 @@
       "salary_display": "Not provided",
       "posting_date": "20261113",
       "job_description_original": "作為客戶的主要聯絡窗口，負責客戶關係維護、解決方案執行及專案管理。\n\n與客戶進行深度溝通，深入了解其業務需求與痛點，提供專業建議與客製化解決方案，確保客戶滿意度與長期合作關係。\n\n* 解決方案設計與實施\n1. 主導企業核心系統 ERP 解決方案的設計與導入，專注於 ERP 的顧問服務。\n2. 熟悉 ERP 系統導入管理方法論，或擁有 ERP 專案導入執行經驗。\n3. 具備 Oracle NetSuite ERP, Fusion ERP, EBS ERP 或 SAP S4/HANA, B1 經驗者尤佳。\n4. 提供附屬解決方案，包括 CRM, SCM, WMS, 數據中台建置及生成式 AI 技術應用。\n5. 根據客戶需求，設計並實施符合其業務流程的解決方案，協助客戶提升營運效率與競爭力。\n\n* 客戶群體與業務範圍\n台灣中大型企業客戶，協助其進行數位轉型、系統優化與創新技術導入。\n\n* 客戶成功管理與專案執行\n1. 協同內部 PMO 團隊，全程監控中大型專案的執行進度，確保專案按時、按預算完成並達成客戶目標。\n2. 協調跨團隊資源，確保專案順利進行，並與客戶保持緊密溝通，即時解決專案過程中的挑戰。",
-      "job_title_en": "ERP Project Manager / Solution Consultant",
-      "summary_en": "This position combines high-level ERP solution design with rigorous project management for large-scale digital transformation. It requires deep expertise in major ERP systems like SAP or Oracle to drive client success and operational efficiency.",
-      "summary_zh": "此職位結合了高階 ERP 解決方案設計與大型數位轉型的嚴謹專案管理。需要具備 SAP 或 Oracle 等主要系統的專業知識，以推動客戶成功與營運效率。",
+      "job_title_en": "Project Manager (ERP & Digital Transformation)",
+      "summary_en": "This high-level role focuses on designing and implementing ERP solutions (Oracle/SAP) for large enterprises. It combines technical consultancy with project governance to drive digital transformation and ensure client success.",
+      "summary_zh": "此高階職位專注於為大型企業設計與導入 ERP 解決方案（如 Oracle/SAP）。它結合了技術顧問與專案治理，旨在推動數位轉型並確保客戶成功。",
       "classification": "Hybrid",
-      "rationale_en": "The role requires both solution design (Product/Consulting) and end-to-end project execution monitoring (Project Management).",
-      "rationale_zh": "此角色同時需要解決方案設計（產品/顧問）以及端對端的專案執行監控（專案管理）。",
+      "rationale_en": "The role involves both solution design (Product/Consulting) and project execution monitoring (Project Management).",
+      "rationale_zh": "該職位同時涉及解決方案設計（產品/顧問）與專案執行監控（專案管理）。",
       "competencies": [
         {
           "category": "Knowledge",
           "name_en": "ERP Implementation Methodology",
           "name_zh": "ERP 導入方法論",
           "evidence_type": "Explicit",
-          "excerpt": "熟悉 ERP 系統導入管理方法論，或擁有 ERP 專案導入執行經驗。"
+          "excerpt": "熟悉 ERP 系統導入管理方法論，或擁有 ERP 專案導入執行經驗"
         },
         {
           "category": "Skills",
-          "name_en": "Solution Architecture Design",
-          "name_zh": "解決方案架構設計",
+          "name_en": "Solution Design and Implementation",
+          "name_zh": "解決方案設計與實施",
           "evidence_type": "Explicit",
           "excerpt": "主導企業核心系統 ERP 解決方案的設計與導入"
         },
         {
           "category": "Skills",
-          "name_en": "Budget and Schedule Control",
-          "name_zh": "預算與進度管控",
+          "name_en": "Cross-team Resource Coordination",
+          "name_zh": "跨團隊資源協調",
           "evidence_type": "Explicit",
-          "excerpt": "確保專案按時、按預算完成並達成客戶目標。"
+          "excerpt": "協調跨團隊資源，確保專案順利進行"
         },
         {
           "category": "Attitudes",
-          "name_en": "Client-Centric Problem Solving",
-          "name_zh": "以客戶為中心的解決問題態度",
-          "evidence_type": "Inferred",
-          "excerpt": "深入了解其業務需求與痛點，提供專業建議與客製化解決方案"
+          "name_en": "Customer Success Orientation",
+          "name_zh": "客戶成功導向",
+          "evidence_type": "Explicit",
+          "excerpt": "與客戶保持緊密溝通，即時解決專案過程中的挑戰"
         }
       ]
     },
@@ -2361,33 +2263,33 @@
       "salary_display": "Not provided",
       "posting_date": "20261124",
       "job_description_original": "術，致力於協助企業無需撰寫程式，即可快速建構專屬的 AI 知識大腦，實現資料的智能應用與私有部署。\n\n\n\n【這份工作將會做什麼】\n作為 APMIC 的專案經理，你將是 AI 技術與客戶商業價值之間的關鍵橋樑。你將負責驅動公司核心產品的專案成功落地，",
-      "job_title_en": "Professional Services Project Manager (AI)",
-      "summary_en": "This PM role focuses on the successful landing and implementation of AI products for enterprise clients. The goal is to bridge the gap between AI technology and business value through effective project delivery.",
-      "summary_zh": "此專案經理職位專注於為企業客戶成功落地與導入 AI 產品。目標是透過有效的專案交付，連結 AI 技術與商業價值。",
+      "job_title_en": "Project Manager (AI Professional Services)",
+      "summary_en": "As a Professional Services PM, this role bridges AI technology and business value by ensuring the successful deployment of AI knowledge base products. It focuses on driving project delivery and realizing client business goals through AI.",
+      "summary_zh": "作為專業服務專案經理，此職位透過確保 AI 知識大腦產品的成功部署，連結 AI 技術與商業價值。重點在於推動專案交付並透過 AI 實現客戶商業目標。",
       "classification": "PjM",
-      "rationale_en": "The 'PS-PM' prefix and the focus on 'landing' products for clients indicate a delivery-focused project management role.",
-      "rationale_zh": "「PS-PM」前綴以及專注於為客戶「落地」產品，顯示這是一個以交付為中心的專案管理角色。",
+      "rationale_en": "The role is focused on the 'landing' and delivery of specific AI products to clients, typical of a Professional Services Project Manager.",
+      "rationale_zh": "該職位專注於特定 AI 產品在客戶端的「落地」與交付，是典型的專業服務專案經理（PS-PM）。",
       "competencies": [
         {
           "category": "Knowledge",
-          "name_en": "AI Knowledge Brain Deployment",
-          "name_zh": "AI 知識大腦部署知識",
-          "evidence_type": "Inferred",
-          "excerpt": "致力於協助企業無需撰寫程式，即可快速建構專屬的 AI 知識大腦"
-        },
-        {
-          "category": "Skills",
-          "name_en": "Product Implementation and Landing",
-          "name_zh": "產品導入與落地執行",
+          "name_en": "AI Knowledge Base Deployment",
+          "name_zh": "AI 知識庫部署知識",
           "evidence_type": "Explicit",
-          "excerpt": "你將負責驅動公司核心產品的專案成功落地"
+          "excerpt": "快速建構專屬的 AI 知識大腦，實現資料的智能應用與私有部署"
         },
         {
           "category": "Skills",
           "name_en": "Business Value Translation",
-          "name_zh": "商業價值轉化能力",
+          "name_zh": "商業價值轉化",
           "evidence_type": "Explicit",
-          "excerpt": "你將是 AI 技術與客戶商業價值之間的關鍵橋樑。"
+          "excerpt": "你將是 AI 技術與客戶商業價值之間的關鍵橋樑"
+        },
+        {
+          "category": "Attitudes",
+          "name_en": "Success-Driven Execution",
+          "name_zh": "成功驅動的執行力",
+          "evidence_type": "Explicit",
+          "excerpt": "你將負責驅動公司核心產品的專案成功落地"
         }
       ]
     }
